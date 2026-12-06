@@ -8,6 +8,18 @@ ni ninguna otra protección de Windows: solo copia, verifica y quita esa DLL.
 
 Todo funciona sin Claude ni Codex: basta con hacer doble clic en los archivos `.cmd`.
 
+## Requisitos y alcance probado
+
+- **Memoria: funcionó porque la notebook de prueba tiene 24 GB de RAM** (8 + 16), y no los 8 GB con
+  los que suelen venir estos equipos. Durante la partida el juego usó unos 8,7 GB de RAM y unos
+  4,3 GB de memoria de video compartida, que en una APU también sale de la RAM: en total, unos 13 GB.
+  **Con 8 GB no es esperable que funcione.** Con 16 GB no se probó.
+- Solo se probó en una Radeon Vega 8 (Ryzen 7 5800U, controlador AMD 31.0.21927.6001) con Forza
+  Horizon 6 3.498.592.0, instalado desde la Store en `C:\XboxGames\Forza Horizon 6\Content`. Otras
+  GPU, controladores o versiones del juego no están probados.
+- **Antitrampas:** en las partidas de prueba no hubo problemas, pero no se puede garantizar cómo
+  reacciona ante una DLL ajena dentro del juego, sobre todo en línea. Lo usás bajo tu propio riesgo.
+
 ## Contenido
 
 | Archivo | Para qué sirve |

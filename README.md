@@ -153,10 +153,11 @@ Source code:
 
 Requirements:
 
+- **System memory: this only worked because the test notebook has 24 GB of RAM** (8 + 16 GB), not the 8 GB these laptops usually ship with. During play the game used about 8.7 GB of RAM plus about 4.3 GB of shared GPU memory. On an APU that shared memory is also taken from system RAM, so the total is about 13 GB. A machine with 8 GB is not expected to run the game. 16 GB was not tested.
 - Forza Horizon 6 installed from the Microsoft Store or the Xbox app in `C:\XboxGames\Forza Horizon 6\Content`. Change `carpetaJuego` in `package/paquete.json` if yours is elsewhere.
 - Windows PowerShell 5.1, which is included with Windows. Administrator rights are not required.
 
-The `package/` folder is ready to use. Its scripts and documents are in Spanish; `package/LEEME.md` is the full guide.
+The easiest way to get it is the ZIP attached to the latest [release](https://github.com/sebacersofios/fz6-vega-d3d12/releases/latest). It contains the same files as the `package/` folder. The `package/` folder is ready to use. Its scripts and documents are in Spanish; `package/LEEME.md` is the full guide.
 
 | Action | Command (double-click or run from `package/`) |
 |---|---|
@@ -227,6 +228,7 @@ The GPU bench scenarios:
 ## Known limitations
 
 - **Tested scope:** validated only on a Radeon Vega 8 (Ryzen 7 5800U) with Forza Horizon 6 3.498.592.0 and Agility SDK 1.619.2. Other Vega or GCN GPUs, other drivers and other game versions are untested.
+- **Memory:** the test notebook has 24 GB of RAM. The game needed about 13 GB, counting RAM plus shared GPU memory, so the common 8 GB configuration of these laptops is not expected to be enough. 16 GB was not tested.
 - **Unimplemented translations:** the following are rejected on purpose, with a log entry:
   - split barriers (`BEGIN_ONLY` / `END_ONLY`);
   - streaming textures with UAV or RT usage;
