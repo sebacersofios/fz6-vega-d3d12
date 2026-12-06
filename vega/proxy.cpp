@@ -60,6 +60,29 @@ void log(const char* format, ...) noexcept {
     std::fflush(file);
 }
 
+// Rev 7o: diagnostic level. Normal (default): start-up, warnings, failures and rejections only.
+// Detailed (the 7n behavior): every trace, the barrier pattern inventory and the resource creation
+// notes. Enabled by a file "fz6-vega-diagnostico.txt" next to this DLL or FZ6_VEGA_DIAGNOSTICO=1.
+bool detailed_log() noexcept {
+    static const bool value=[] {
+        wchar_t flag[4]{};
+        if (GetEnvironmentVariableW(L"FZ6_VEGA_DIAGNOSTICO",flag,4)==1 && flag[0]==L'1') return true;
+        HMODULE self{};
+        if (!GetModuleHandleExW(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS|GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT,
+                reinterpret_cast<LPCWSTR>(&detailed_log),&self)) return false;
+        wchar_t path[MAX_PATH]{};
+        const DWORD size=GetModuleFileNameW(self,path,MAX_PATH);
+        if (!size || size>=MAX_PATH) return false;
+        wchar_t* slash=wcsrchr(path,L'\\');
+        const wchar_t name[]=L"\\fz6-vega-diagnostico.txt";
+        if (!slash || size_t(slash-path)+std::size(name)>=MAX_PATH) return false;
+        std::copy(std::begin(name),std::end(name),slash);
+        return GetFileAttributesW(path)!=INVALID_FILE_ATTRIBUTES;
+    }();
+    return value;
+}
+
+
 HMODULE original_module() noexcept {
     static HMODULE module=[] {
         wchar_t path[MAX_PATH]{};
@@ -248,9 +271,9 @@ HRESULT STDMETHODCALLTYPE checked_features(ID3D12Device* device,D3D12_FEATURE fe
     auto fn=ORIGINAL(ID3D12Device,CheckFeatureSupport,device);
     if (!fn) return E_UNEXPECTED;
     const bool trace=feature_calls.fetch_add(1)<96;
-    if (trace) log("CheckFeatureSupport begin feature=%u bytes=%u",unsigned(feature),size);
+    if (trace && detailed_log()) log("CheckFeatureSupport begin feature=%u bytes=%u",unsigned(feature),size);
     HRESULT hr=fn(device,feature,data,size);
-    if (trace || FAILED(hr)) log("CheckFeatureSupport end feature=%u hr=%08lx",unsigned(feature),static_cast<unsigned long>(hr));
+    if ((trace && detailed_log()) || FAILED(hr)) log("CheckFeatureSupport end feature=%u hr=%08lx",unsigned(feature),static_cast<unsigned long>(hr));
     if (SUCCEEDED(hr) && data) {
         if (feature==D3D12_FEATURE_SHADER_MODEL && size>=sizeof(D3D12_FEATURE_DATA_SHADER_MODEL))
             log("native shader-model=0x%x",unsigned(static_cast<D3D12_FEATURE_DATA_SHADER_MODEL*>(data)->HighestShaderModel));
@@ -378,6 +401,7 @@ thread_local int creation_depth{};
 
 void note_creation(const char* api,HRESULT hr,void** out,D3D12_RESOURCE_DIMENSION dimension,DXGI_FORMAT format,
     D3D12_RESOURCE_FLAGS flags,UINT samples,UINT state,int heap,UINT heap_flags,bool tracked,bool registered) {
+    if (!detailed_log()) return;    // diagnostic-only notes (rev 7o)
     if (FAILED(hr) || !out || !*out || dimension!=D3D12_RESOURCE_DIMENSION_TEXTURE2D) return;
     ID3D12Resource* resource{};
     if (FAILED(qi(*out,IID_ID3D12Resource,&resource))) return;
@@ -434,6 +458,7 @@ void explain_untracked(ID3D12Resource* r,const char* role) {
         log("  creation #%llu of %llu api=%s format=%d flags=%u samples=%u state=%u heap=%d heap-flags=%x tracked=%d registered=%d",
             note.seq,static_cast<unsigned long long>(creation_seq.load()),note.api,int(note.format),note.flags,note.samples,
             note.state,note.heap,note.heap_flags,int(note.tracked),int(note.registered));
+    else if (!detailed_log()) log("  creation notes are recorded only with detailed diagnostics (fz6-vega-diagnostico.txt)");
     else log("  no creation hook ever recorded this pointer (created outside the hooked device paths)");
 }
 
@@ -583,7 +608,7 @@ HRESULT STDMETHODCALLTYPE committed(ID3D12Device10* d,const D3D12_HEAP_PROPERTIE
         return hr;
     }
     const bool trace=resource_calls.fetch_add(1)<64;
-    if (trace) log("CreateCommittedResource3 begin dim=%d format=%d layout=%d legacy=%u",int(desc->Dimension),int(desc->Format),
+    if (trace && detailed_log()) log("CreateCommittedResource3 begin dim=%d format=%d layout=%d legacy=%u",int(desc->Dimension),int(desc->Format),
         int(layout),unsigned(state));
     ++creation_depth;
     HRESULT hr=d->lpVtbl->CreateCommittedResource2(d,heap,flags,desc,state,clear,nullptr,iid,out);
@@ -606,7 +631,7 @@ HRESULT STDMETHODCALLTYPE committed(ID3D12Device10* d,const D3D12_HEAP_PROPERTIE
         *out=nullptr;
         hr=E_FAIL;
     }
-    if (trace || FAILED(hr)) log("CreateCommittedResource3 end hr=%08lx",static_cast<unsigned long>(hr));
+    if ((trace && detailed_log()) || FAILED(hr)) log("CreateCommittedResource3 end hr=%08lx",static_cast<unsigned long>(hr));
     return hr;
 }
 
@@ -667,7 +692,7 @@ HRESULT STDMETHODCALLTYPE placed(ID3D12Device10* d,ID3D12Heap* heap,UINT64 offse
         *out=nullptr;
         hr=E_FAIL;
     }
-    log("CreatePlacedResource2 native placed resource dim=%d format=%d layout=%d legacy=%u flags=%u samples=%u hr=%08lx",
+    if (FAILED(hr) || detailed_log()) log("CreatePlacedResource2 native placed resource dim=%d format=%d layout=%d legacy=%u flags=%u samples=%u hr=%08lx",
         int(desc->Dimension),int(desc->Format),int(layout),unsigned(state),unsigned(desc->Flags),desc->SampleDesc.Count,
         static_cast<unsigned long>(hr));
     return hr;
@@ -697,7 +722,7 @@ HRESULT STDMETHODCALLTYPE reserved(ID3D12Device10* d,const D3D12_RESOURCE_DESC* 
             if (!registered) { release(static_cast<IUnknown*>(*out)); *out=nullptr; hr=E_FAIL; }
             static std::atomic_uint streaming{};
             const unsigned n=streaming.fetch_add(1);
-            if (n<64 || (n&(n-1))==0)
+            if (detailed_log() && (n<64 || (n&(n-1))==0))
                 log("CreateReservedResource2 streaming texture #%u format=%d mips=%u size=%llux%u layout=%d hr=%08lx",n,
                     int(desc->Format),unsigned(desc->MipLevels),static_cast<unsigned long long>(desc->Width),desc->Height,int(layout),
                     static_cast<unsigned long>(hr));
@@ -736,7 +761,7 @@ HRESULT STDMETHODCALLTYPE reserved(ID3D12Device10* d,const D3D12_RESOURCE_DESC* 
             hr=E_FAIL;
         }
     }
-    log("CreateReservedResource2 native sparse resource dim=%d format=%d layout=%d legacy=%u flags=%u hr=%08lx",
+    if (FAILED(hr) || detailed_log()) log("CreateReservedResource2 native sparse resource dim=%d format=%d layout=%d legacy=%u flags=%u hr=%08lx",
         int(desc->Dimension),int(desc->Format),int(layout),unsigned(state),unsigned(desc->Flags),static_cast<unsigned long>(hr));
     return hr;
 }
@@ -924,7 +949,7 @@ bool record_step(AliasList& record,D3D12_COMMAND_LIST_TYPE queue,const vega::Tra
     if (!step.whole || step.init!=vega::Translation::Init::none) {
         static std::atomic_uint mixed{};
         const unsigned n=mixed.fetch_add(1);
-        if (n<32 || (n&(n-1))==0)
+        if (detailed_log() && (n<32 || (n&(n-1))==0))
             log("Tracked step per subresource #%u count=%u range=%u+%u,%u+%u,%u+%u init=%d transitions=%zu+%zu",n,count,
                 step.mip,step.mips,step.slice,step.slices,step.plane,step.planes,int(step.init),out.pre.size(),out.post.size());
     }
@@ -1003,11 +1028,11 @@ void STDMETHODCALLTYPE barrier(ID3D12GraphicsCommandList7* list,UINT count,const
         return;
     }
     const bool trace=barrier_calls.fetch_add(1)<96;
-    if (trace) log("Barrier begin groups=%u",count);
+    if (trace && detailed_log()) log("Barrier begin groups=%u",count);
     try {
         std::unique_lock lock(alias_state_lock);
         const auto queue=list->lpVtbl->GetType(list);
-        log_patterns(groups,count,queue);
+        if (detailed_log()) log_patterns(groups,count,queue);
         auto result=vega::translate({groups,count},queue,describe_resource);
         if (result.error) {
             reject_submission(list);
@@ -1102,14 +1127,14 @@ void STDMETHODCALLTYPE barrier(ID3D12GraphicsCommandList7* list,UINT count,const
                 }
                 static std::atomic_uint activations{};
                 const unsigned seen=activations.fetch_add(1);
-                if (seen<64 || (seen & (seen-1))==0)
+                if (detailed_log() && (seen<64 || (seen & (seen-1))==0))
                     log("Barrier activated aliased texture #%u init=%d discards=%zu queue=%d",seen,int(step.init),r.discards.size(),int(queue));
             }
             batch.insert(batch.end(),r.post.begin(),r.post.end());
         }
         for (;next<result.barriers.size();++next) batch.push_back(result.barriers[next]);
         flush();
-        if (trace) log("Barrier end legacy=%zu steps=%zu",result.barriers.size(),result.steps.size());
+        if (trace && detailed_log()) log("Barrier end legacy=%zu steps=%zu",result.barriers.size(),result.steps.size());
     } catch (...) {
         reject_submission(list);
         log("Barrier rejected: allocation or translation failed");
@@ -1310,7 +1335,7 @@ void STDMETHODCALLTYPE execute(ID3D12CommandQueue* queue,UINT count,ID3D12Comman
                 if (state.queue && state.queue!=queue && !entry.decays) {
                     static std::atomic_uint switches{};
                     const unsigned n=switches.fetch_add(1);
-                    if (n<16 || (n & (n-1))==0) log("ExecuteCommandLists tracked texture changed queue #%u type=%d",n,int(type));
+                    if (detailed_log() && (n<16 || (n & (n-1))==0)) log("ExecuteCommandLists tracked texture changed queue #%u type=%d",n,int(type));
                 }
                 const UINT subresources=UINT(usage.current.size());
                 if (!subresources) { state.queue=queue; continue; }
@@ -1398,7 +1423,7 @@ void STDMETHODCALLTYPE execute(ID3D12CommandQueue* queue,UINT count,ID3D12Comman
             merged.push_back(lists[i]);
         }
         const bool trace=submission_calls.fetch_add(1)<48;
-        if (trace) log("ExecuteCommandLists begin lists=%u type=%d",count,int(type));
+        if (trace && detailed_log()) log("ExecuteCommandLists begin lists=%u type=%d",count,int(type));
         if (fix_lists) {
             fn(queue,static_cast<UINT>(merged.size()),merged.data());
             if (!finish_fixups(queue)) {
@@ -1407,12 +1432,12 @@ void STDMETHODCALLTYPE execute(ID3D12CommandQueue* queue,UINT count,ID3D12Comman
             }
             static std::atomic_uint fixed{};
             const unsigned n=fixed.fetch_add(1);
-            if (n<32 || (n & (n-1))==0)
+            if (detailed_log() && (n<32 || (n & (n-1))==0))
                 log("ExecuteCommandLists inserted %u fix-up list(s) #%u type=%d at-start=%zu",fix_lists,n,int(type),start_fixups.size());
         } else {
             fn(queue,count,lists);
         }
-        if (trace) log("ExecuteCommandLists end lists=%u",count);
+        if (trace && detailed_log()) log("ExecuteCommandLists end lists=%u",count);
         lock.lock();
         for (const auto& [resource,entry] : final_states) {
             if (!save_alias_state(resource,entry.state)) {
@@ -1480,7 +1505,8 @@ void prepare_device(void* object) {
         patch(device4,{HOOK(ID3D12Device4,CreateCommandList1,create_list1)}) &&
         patch(base,{HOOK(ID3D12Device,CreateCommandList,create_list),HOOK(ID3D12Device,CreateCommandQueue,create_queue)}) &&
         mark(base,marker_device);
-    log("target adapter verified, checked legacy translation=%s, full Enhanced Barriers not advertised",ready?"ready":"off");
+    log("target adapter verified, checked legacy translation=%s, full Enhanced Barriers not advertised, rev 7o, diagnostics=%s",
+        ready?"ready":"off",detailed_log()?"detailed":"normal");
     release(device4);
     release(device10);
     release(base);
