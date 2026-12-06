@@ -1,0 +1,6 @@
+2026-12-06T02:24:47.0814020-03:00  Agregada d3d12.dll. Destino antes ausente. SHA-256 228CD79665561CC4CCD8AEBAF9529AA15E47DFA74C253CF36C88D3ABB497BE52. Smart App Control: 0.
+2026-12-06T02:24:52.2919698-03:00  PID=25196; responde=True; ventana=
+2026-12-06T02:24:55.3672590-03:00  PID=25196; responde=True; ventana=Forza Horizon 6
+2026-12-06T02:27:43.9786140-03:00  
+2026-12-06T02:27:45.2513800-03:00  Reversión verificada. Smart App Control: 0.
+2026-12-06T02:27:45.2662121-03:00  Registro de Direct3D archivado: <workspace>\outputs\d3d12-vega-mosaicos-14.log

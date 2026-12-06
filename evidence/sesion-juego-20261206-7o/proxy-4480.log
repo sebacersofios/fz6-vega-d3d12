@@ -1,0 +1,120 @@
+54121484 tid=2368 D3D12CreateDevice begin level=b000 create
+54122140 tid=2368 D3D12CreateDevice end hr=00000000
+54122140 tid=2368 adapter 1002:1638 dedicated=519847936 shared=12516358144
+54122140 tid=2368 native DXGI memory segment=0 hr=00000000 budget=12230899712 usage=663552 available=6249667584 reserved=0
+54122140 tid=2368 native DXGI memory segment=1 hr=00000000 budget=0 usage=0 available=0 reserved=0
+54122140 tid=2368 target adapter verified, checked legacy translation=ready, full Enhanced Barriers not advertised, rev 7o, diagnostics=normal
+54122140 tid=2368 native shader-model=0x67
+54122140 tid=2368 native enhanced=0 culled=0 relaxed=0 (feature result unchanged)
+54133078 tid=18200 D3D12CreateDevice begin level=b000 create
+54133343 tid=18200 D3D12CreateDevice end hr=00000000
+54133343 tid=18200 adapter 1002:1638 dedicated=519847936 shared=12516358144
+54133343 tid=18200 native DXGI memory segment=0 hr=00000000 budget=12230899712 usage=663552 available=6249667584 reserved=0
+54133343 tid=18200 native DXGI memory segment=1 hr=00000000 budget=0 usage=0 available=0 reserved=0
+54133343 tid=18200 native enhanced=0 culled=0 relaxed=0 (feature result unchanged)
+54133343 tid=18200 target adapter verified, checked legacy translation=ready, full Enhanced Barriers not advertised, rev 7o, diagnostics=normal
+54133343 tid=18200 native enhanced=0 culled=0 relaxed=0 (feature result unchanged)
+54133343 tid=18200 native shader-model=0x67
+54172140 tid=10044 D3D12CreateDevice begin level=c100 create
+54172421 tid=10044 D3D12CreateDevice end hr=00000000
+54172421 tid=10044 adapter 1002:1638 dedicated=519847936 shared=12516358144
+54172421 tid=10044 native DXGI memory segment=0 hr=00000000 budget=12230899712 usage=663552 available=6249667584 reserved=0
+54172421 tid=10044 native DXGI memory segment=1 hr=00000000 budget=0 usage=0 available=0 reserved=0
+54172421 tid=10044 native enhanced=0 culled=0 relaxed=0 (feature result unchanged)
+54172421 tid=10044 target adapter verified, checked legacy translation=ready, full Enhanced Barriers not advertised, rev 7o, diagnostics=normal
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 CheckFeatureSupport end feature=3 hr=80004005
+54172437 tid=10044 native mesh=0 sampler=0
+54172437 tid=10044 native enhanced=0 culled=0 relaxed=0 (feature result unchanged)
+54172437 tid=10044 native shader-model=0x67
+54173062 tid=10044 native shader-model=0x61
+54175515 tid=15700 D3D12CreateDevice begin level=b000 create
+54175515 tid=15700 D3D12CreateDevice end hr=00000000
+54175515 tid=15700 adapter 1002:1638 dedicated=519847936 shared=12516358144
+54175515 tid=15700 native DXGI memory segment=0 hr=00000000 budget=12230899712 usage=882733056 available=6249667584 reserved=0
+54175515 tid=15700 native DXGI memory segment=1 hr=00000000 budget=0 usage=0 available=0 reserved=0
+54175515 tid=15700 native enhanced=0 culled=0 relaxed=0 (feature result unchanged)

@@ -1,0 +1,51 @@
+﻿Muestras: 71  (13:58:06 a 14:05:55), descartando los primeros 150 s
+columna                         prom       min       p50       p95       max
+segundos                       384,8     152,0     390,0     601,0     621,0
+cpu_juego_pct                   18,9      11,5      18,7      26,2      32,8
+cpu_monitor_pct                  0,2       0,1       0,2       0,3       0,4
+cpu_sistema_pct                 19,4      11,0      19,0      32,0      48,0
+cpu_rendimiento_pct             80,5      73,0      76,0      96,0     146,0
+cpu_mhz_efectivos            1.529,8   1.388,0   1.445,0   1.825,0   2.775,0
+cpu_nucleo_max_pct              49,2      28,0      45,0      72,0      96,0
+ram_juego_mb                 8.710,9   8.157,0   8.701,0   9.027,0   9.056,0
+privada_juego_mb             8.944,4   8.320,0   8.912,0   9.254,0   9.300,0
+hilos_juego                    126,8     125,0     127,0     130,0     134,0
+ram_libre_mb                 5.948,9   5.640,0   5.993,0   6.185,0   6.240,0
+comprometida_mb             20.672,1  20.076,0  20.761,0  20.924,0  20.978,0
+limite_comprometida_mb      31.553,0  31.553,0  31.553,0  31.553,0  31.553,0
+paginas_leidas_s                89,0       0,0       0,0     489,0   1.110,0
+gpu_3d_juego_pct                96,4       2,0     100,0     100,0     100,0
+gpu_computo_juego_pct            0,0       0,0       0,0       0,0       0,0
+gpu_copia_juego_pct              1,2       0,0       0,0       8,0      10,0
+gpu_3d_total_pct                96,4       5,0     100,0     100,0     100,0
+vram_dedicada_juego_mb         402,4     332,0     411,0     427,0     430,0
+compartida_juego_mb          4.322,6   3.963,0   4.329,0   4.548,0   4.559,0
+vram_dedicada_total_mb         479,2     383,0     484,0     492,0     494,0
+compartida_total_mb          4.414,5   4.101,0   4.442,0   4.629,0   4.640,0
+limite_pasivo_chgz_pct         100,0     100,0     100,0     100,0     100,0
+temp_batz_c                     28,6      28,1      28,1      29,1      29,1
+limite_pasivo_batz_pct         100,0     100,0     100,0     100,0     100,0
+temp_locz_c                     48,5      48,1      48,1      50,1      51,1
+limite_pasivo_locz_pct         100,0     100,0     100,0     100,0     100,0
+temp_extz_c                     48,0      47,1      48,1      48,1      48,1
+limite_pasivo_extz_pct         100,0     100,0     100,0     100,0     100,0
+temp_gfxz_c                     25,1      25,1      25,1      25,1      25,1
+limite_pasivo_gfxz_pct         100,0     100,0     100,0     100,0     100,0
+temp_cpuz_c                     57,1      55,1      55,1      68,1      68,1
+limite_pasivo_cpuz_pct         100,0     100,0     100,0     100,0     100,0
+bateria_pct                     81,3      78,0      81,0      84,0      84,0
+enchufada                  True
+responde                   True
+log_lineas_nuevas              621,5       0,0     547,0   1.563,0   2.408,0
+rechazos_nuevos                  0,0       0,0       0,0       0,0       0,0
+avisos_nuevos                    0,0       0,0       0,0       0,0       0,0
+
+Por minuto: min | CPU juego | núcleo máx | MHz | GPU3D juego | GPU3D total | RAM juego | compartida juego | RAM libre | CPUZ °C | líneas log
+  3 |  16,4 |    52 | 1.823 |    98 |    98 |  8.241 |  4.065 |  6.099 |  67,2 |   5.936
+  4 |  21,8 |    53 | 1.498 |    95 |    95 |  8.481 |  4.180 |  5.953 |  58,0 |   5.707
+  5 |  16,9 |    48 | 1.479 |    98 |    98 |  8.649 |  4.324 |  5.841 |  55,1 |   4.053
+  6 |  19,4 |    53 | 1.475 |    96 |    96 |  8.629 |  4.326 |  6.009 |  55,1 |   7.794
+  7 |  20,4 |    45 | 1.458 |    98 |    98 |  8.988 |  4.392 |  5.772 |  55,7 |   4.692
+  8 |  18,2 |    43 | 1.493 |   100 |   100 |  8.948 |  4.416 |  5.906 |  55,1 |   7.404
+  9 |  19,6 |    47 | 1.485 |   100 |   100 |  8.829 |  4.411 |  6.036 |  55,1 |   6.467
+ 10 |  18,6 |    51 | 1.531 |    87 |    87 |  8.989 |  4.495 |  5.966 |  55,1 |   2.075

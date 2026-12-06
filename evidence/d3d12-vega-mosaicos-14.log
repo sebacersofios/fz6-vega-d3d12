@@ -1,0 +1,1352 @@
+9297281 tid=17548 D3D12CreateDevice begin level=b000 create
+9297859 tid=17548 D3D12CreateDevice end hr=00000000
+9297859 tid=17548 adapter 1002:1638 dedicated=519847936 shared=12516358144
+9297859 tid=17548 native DXGI memory segment=0 hr=00000000 budget=12230899712 usage=663552 available=6249667584 reserved=0
+9297859 tid=17548 native DXGI memory segment=1 hr=00000000 budget=0 usage=0 available=0 reserved=0
+9297859 tid=17548 target adapter verified, checked legacy translation=ready, full Enhanced Barriers not advertised
+9297859 tid=17548 CheckFeatureSupport begin feature=2 bytes=24
+9297859 tid=17548 CheckFeatureSupport end feature=2 hr=00000000
+9297859 tid=17548 CheckFeatureSupport begin feature=7 bytes=4
+9297859 tid=17548 CheckFeatureSupport end feature=7 hr=00000000
+9297859 tid=17548 native shader-model=0x67
+9297859 tid=17548 CheckFeatureSupport begin feature=0 bytes=60
+9297859 tid=17548 CheckFeatureSupport end feature=0 hr=00000000
+9297859 tid=17548 CheckFeatureSupport begin feature=41 bytes=12
+9297859 tid=17548 CheckFeatureSupport end feature=41 hr=00000000
+9297859 tid=17548 native enhanced=0 culled=0 relaxed=0 (feature result unchanged)
+9297859 tid=17548 CheckFeatureSupport begin feature=45 bytes=8
+9297859 tid=17548 CheckFeatureSupport end feature=45 hr=00000000
+9297859 tid=17548 CheckFeatureSupport begin feature=16 bytes=20
+9297859 tid=17548 CheckFeatureSupport end feature=16 hr=00000000
+9302546 tid=17440 D3D12CreateDevice begin level=b000 create
+9302843 tid=17440 D3D12CreateDevice end hr=00000000
+9302843 tid=17440 adapter 1002:1638 dedicated=519847936 shared=12516358144
+9302843 tid=17440 native DXGI memory segment=0 hr=00000000 budget=12230899712 usage=663552 available=6249667584 reserved=0
+9302843 tid=17440 native DXGI memory segment=1 hr=00000000 budget=0 usage=0 available=0 reserved=0
+9302843 tid=17440 CheckFeatureSupport begin feature=41 bytes=12
+9302843 tid=17440 CheckFeatureSupport end feature=41 hr=00000000
+9302843 tid=17440 native enhanced=0 culled=0 relaxed=0 (feature result unchanged)
+9302843 tid=17440 target adapter verified, checked legacy translation=ready, full Enhanced Barriers not advertised
+9302843 tid=17440 CheckFeatureSupport begin feature=2 bytes=24
+9302843 tid=17440 CheckFeatureSupport end feature=2 hr=00000000
+9302843 tid=17440 CheckFeatureSupport begin feature=0 bytes=60
+9302843 tid=17440 CheckFeatureSupport end feature=0 hr=00000000
+9302843 tid=17440 CheckFeatureSupport begin feature=16 bytes=20
+9302843 tid=17440 CheckFeatureSupport end feature=16 hr=00000000
+9302843 tid=17440 CheckFeatureSupport begin feature=41 bytes=12
+9302843 tid=17440 CheckFeatureSupport end feature=41 hr=00000000
+9302843 tid=17440 native enhanced=0 culled=0 relaxed=0 (feature result unchanged)
+9302843 tid=17440 CheckFeatureSupport begin feature=7 bytes=4
+9302843 tid=17440 CheckFeatureSupport end feature=7 hr=00000000
+9302843 tid=17440 native shader-model=0x67
+9303984 tid=424 D3D12CreateDevice begin level=c100 create
+9304250 tid=424 D3D12CreateDevice end hr=00000000
+9304250 tid=424 adapter 1002:1638 dedicated=519847936 shared=12516358144
+9304250 tid=424 native DXGI memory segment=0 hr=00000000 budget=12230899712 usage=663552 available=6249667584 reserved=0
+9304250 tid=424 native DXGI memory segment=1 hr=00000000 budget=0 usage=0 available=0 reserved=0
+9304250 tid=424 CheckFeatureSupport begin feature=41 bytes=12
+9304250 tid=424 CheckFeatureSupport end feature=41 hr=00000000
+9304250 tid=424 native enhanced=0 culled=0 relaxed=0 (feature result unchanged)
+9304250 tid=424 target adapter verified, checked legacy translation=ready, full Enhanced Barriers not advertised
+9304265 tid=424 CheckFeatureSupport begin feature=21 bytes=20
+9304265 tid=424 CheckFeatureSupport end feature=21 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=0 bytes=60
+9304265 tid=424 CheckFeatureSupport end feature=0 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=1 bytes=16
+9304265 tid=424 CheckFeatureSupport end feature=1 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport begin feature=3 bytes=12
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=00000000
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304265 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 CheckFeatureSupport end feature=3 hr=80004005
+9304281 tid=424 native mesh=0 sampler=0
+9304281 tid=424 native enhanced=0 culled=0 relaxed=0 (feature result unchanged)
+9304281 tid=424 native shader-model=0x67
+9304281 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304281 tid=424 CreateCommittedResource3 end hr=00000000
+9304281 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304281 tid=424 CreateCommittedResource3 end hr=00000000
+9304281 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304281 tid=424 CreateCommittedResource3 end hr=00000000
+9304281 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304281 tid=424 CreateCommittedResource3 end hr=00000000
+9304281 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304281 tid=424 CreateCommittedResource3 end hr=00000000
+9304281 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304281 tid=424 CreateCommittedResource3 end hr=00000000
+9304281 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304281 tid=424 CreateCommittedResource3 end hr=00000000
+9304281 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304281 tid=424 CreateCommittedResource3 end hr=00000000
+9304281 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304296 tid=424 CreateCommittedResource3 end hr=00000000
+9304296 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304296 tid=424 CreateCommittedResource3 end hr=00000000
+9304296 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304296 tid=424 CreateCommittedResource3 end hr=00000000
+9304296 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304296 tid=424 CreateCommittedResource3 end hr=00000000
+9304296 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304296 tid=424 CreateCommittedResource3 end hr=00000000
+9304328 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304328 tid=424 CreateCommittedResource3 end hr=00000000
+9304328 tid=424 CreateReservedResource2 native sparse resource dim=1 format=0 layout=-1 legacy=0 flags=0 hr=00000000
+9304328 tid=424 CreateReservedResource2 native sparse resource dim=1 format=0 layout=-1 legacy=0 flags=0 hr=00000000
+9304328 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304343 tid=424 CreateCommittedResource3 end hr=00000000
+9304421 tid=424 CreatePlacedResource2 native placed resource dim=1 format=0 layout=-1 legacy=2755 flags=0 samples=1 hr=00000000
+9304421 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304421 tid=424 CreateCommittedResource3 end hr=00000000
+9304421 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304421 tid=424 CreateCommittedResource3 end hr=00000000
+9304421 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304421 tid=424 CreateCommittedResource3 end hr=00000000
+9304437 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304437 tid=424 CreateCommittedResource3 end hr=00000000
+9304437 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304437 tid=424 CreateCommittedResource3 end hr=00000000
+9304468 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304468 tid=424 CreateCommittedResource3 end hr=00000000
+9304468 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304468 tid=424 CreateCommittedResource3 end hr=00000000
+9304468 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304468 tid=424 CreateCommittedResource3 end hr=00000000
+9304468 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304468 tid=424 CreateCommittedResource3 end hr=00000000
+9304468 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304468 tid=424 CreateCommittedResource3 end hr=00000000
+9304468 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304468 tid=424 CreateCommittedResource3 end hr=00000000
+9304484 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304484 tid=424 CreateCommittedResource3 end hr=00000000
+9304484 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304484 tid=424 CreateCommittedResource3 end hr=00000000
+9304484 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304484 tid=424 CreateCommittedResource3 end hr=00000000
+9304484 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=2755
+9304484 tid=424 CreateCommittedResource3 end hr=00000000
+9304484 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304484 tid=6184 CreateCommittedResource3 begin dim=3 format=99 layout=0 legacy=0
+9304484 tid=424 CreateCommittedResource3 end hr=00000000
+9304484 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304484 tid=424 CreateCommittedResource3 end hr=00000000
+9304484 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304484 tid=6184 CreateCommittedResource3 end hr=00000000
+9304484 tid=424 CreateCommittedResource3 end hr=00000000
+9304484 tid=6184 CreateCommittedResource3 begin dim=3 format=99 layout=0 legacy=0
+9304484 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=6184 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=6184 CreateCommittedResource3 begin dim=3 format=99 layout=0 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=6184 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=6184 CreateCommittedResource3 begin dim=3 format=99 layout=0 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=6184 CreateCommittedResource3 end hr=00000000
+9304500 tid=24704 CreateCommittedResource3 begin dim=3 format=99 layout=0 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=24704 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=6184 CreateCommittedResource3 begin dim=3 format=99 layout=0 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=6184 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=424 CreateCommittedResource3 begin dim=1 format=0 layout=-1 legacy=0
+9304500 tid=6184 CreateCommittedResource3 begin dim=3 format=99 layout=0 legacy=0
+9304500 tid=424 CreateCommittedResource3 end hr=00000000
+9304500 tid=6184 CreateCommittedResource3 end hr=00000000
+9304515 tid=424 ExecuteCommandLists begin lists=1
+9304515 tid=424 ExecuteCommandLists end lists=1
+9304578 tid=424 ExecuteCommandLists begin lists=1
+9304578 tid=424 ExecuteCommandLists end lists=1
+9304687 tid=424 Created #10 CreateCommittedResource3 res=000002571f9a9020 out=000002571f9a9020 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9304687 tid=424 Created #11 CreateCommittedResource3 res=000002577e2aecf0 out=000002577e2aecf0 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9304687 tid=424 Created #12 CreateCommittedResource3 res=000002577e29f460 out=000002577e29f460 format=19 flags=2 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9304687 tid=424 Created #13 CreateCommittedResource3 res=000002577daaca00 out=000002577daaca00 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9304687 tid=424 Created #14 CreateCommittedResource3 res=000002577dab2240 out=000002577dab2240 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9304687 tid=424 Created #15 CreateCommittedResource3 res=000002577daae010 out=000002577daae010 format=62 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9304687 tid=424 Created #16 CreateCommittedResource3 res=000002577dab4e60 out=000002577dab4e60 format=62 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9304703 tid=424 Created #17 CreateCommittedResource3 res=000002577dab6470 out=000002577dab6470 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9304703 tid=424 Created #18 CreateCommittedResource3 res=000002577e2cd0a0 out=000002577e2cd0a0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9304703 tid=424 Created #19 CreateCommittedResource3 res=000002577dab7a80 out=000002577dab7a80 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9304703 tid=424 Created #20 CreateCommittedResource3 res=000002577dab3850 out=000002577dab3850 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9304703 tid=424 Created #21 CreateCommittedResource3 res=000002577daba6a0 out=000002577daba6a0 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9304703 tid=424 Created #22 CreateCommittedResource3 res=000002577dab9090 out=000002577dab9090 format=34 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9304703 tid=424 Barrier begin groups=1
+9304703 tid=424 Pattern type=1 queue=0 sync=2010/40 access=80/8 layout=6/2 flags=5100 placed=1
+9304703 tid=424 Barrier end legacy=1
+9304703 tid=424 CreatePlacedResource2 native placed resource dim=1 format=0 layout=-1 legacy=1024 flags=0 samples=1 hr=00000000
+9304703 tid=424 CreatePlacedResource2 native placed resource dim=1 format=0 layout=-1 legacy=1024 flags=0 samples=1 hr=00000000
+9304703 tid=424 CreatePlacedResource2 native placed resource dim=1 format=0 layout=-1 legacy=1024 flags=0 samples=1 hr=00000000
+9304781 tid=424 native shader-model=0x61
+9304796 tid=424 Created #33 CreateCommittedResource3 res=000002577e2f6b10 out=000002577e2f6b10 format=39 flags=2 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9304796 tid=424 Created #34 CreateCommittedResource3 res=000002577e3047b0 out=000002577e3047b0 format=42 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9304921 tid=6184 ExecuteCommandLists begin lists=1
+9304921 tid=6184 ExecuteCommandLists end lists=1
+9304953 tid=6184 ExecuteCommandLists begin lists=1
+9304953 tid=6184 ExecuteCommandLists end lists=1
+9304968 tid=424 Created #56 CreateCommittedResource3 res=0000025784a585c0 out=0000025784a585c0 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9304968 tid=424 Barrier begin groups=1
+9304968 tid=424 Pattern type=1 queue=0 sync=40/2010 access=8/80 layout=2/6 flags=5100 placed=1
+9304968 tid=424 Barrier end legacy=1
+9304968 tid=424 ExecuteCommandLists begin lists=1
+9304968 tid=424 ExecuteCommandLists end lists=1
+9304968 tid=424 Barrier begin groups=1
+9304968 tid=424 Pattern type=1 queue=0 sync=0/2010 access=80000000/80 layout=0/6 flags=100 placed=1
+9304968 tid=424 Pattern type=1 queue=0 sync=0/2010 access=80000000/80 layout=0/6 flags=100 placed=0
+9304968 tid=424 Pattern type=1 queue=0 sync=0/10 access=80000000/80 layout=0/6 flags=100 placed=0
+9304968 tid=424 Barrier end legacy=85
+9304968 tid=424 Barrier begin groups=1
+9304968 tid=424 Pattern type=2 queue=0 sync=1/200 access=80/400 layout=1/0 flags=0 placed=0
+9304968 tid=424 Barrier end legacy=20
+9304968 tid=424 Barrier begin groups=1
+9304968 tid=424 Pattern type=2 queue=0 sync=200/1 access=400/80 layout=1/0 flags=0 placed=0
+9304968 tid=424 Barrier end legacy=20
+9304968 tid=424 ExecuteCommandLists begin lists=2
+9304968 tid=424 ExecuteCommandLists end lists=2
+9304968 tid=424 Barrier begin groups=1
+9304968 tid=424 Pattern type=1 queue=0 sync=1/40 access=0/8 layout=0/2 flags=1100 placed=0
+9304968 tid=424 Barrier end legacy=1
+9304968 tid=424 Barrier begin groups=1
+9304968 tid=424 Pattern type=1 queue=0 sync=40/2010 access=8/80 layout=2/6 flags=1100 placed=0
+9304968 tid=424 Barrier end legacy=1
+9304968 tid=424 ExecuteCommandLists begin lists=1
+9304968 tid=424 ExecuteCommandLists end lists=1
+9304968 tid=424 Barrier begin groups=1
+9304968 tid=424 Pattern type=1 queue=0 sync=2010/1 access=80/0 layout=6/0 flags=1100 placed=0
+9304968 tid=424 Barrier end legacy=1
+9304968 tid=424 ExecuteCommandLists begin lists=1
+9304968 tid=424 ExecuteCommandLists end lists=1
+9304968 tid=424 ExecuteCommandLists begin lists=1
+9304968 tid=424 ExecuteCommandLists end lists=1
+9304984 tid=424 Barrier begin groups=1
+9304984 tid=424 Barrier end legacy=1
+9304984 tid=424 Barrier begin groups=1
+9304984 tid=424 Barrier end legacy=1
+9304984 tid=424 ExecuteCommandLists begin lists=1
+9304984 tid=424 ExecuteCommandLists end lists=1
+9304984 tid=424 Barrier begin groups=1
+9304984 tid=424 Barrier end legacy=1
+9304984 tid=424 ExecuteCommandLists begin lists=1
+9304984 tid=424 ExecuteCommandLists end lists=1
+9304984 tid=23316 CreatePlacedResource2 native placed resource dim=1 format=0 layout=-1 legacy=1024 flags=0 samples=1 hr=00000000
+9304984 tid=23316 CreatePlacedResource2 native placed resource dim=1 format=0 layout=-1 legacy=1024 flags=0 samples=1 hr=00000000
+9304984 tid=23316 CreatePlacedResource2 native placed resource dim=1 format=0 layout=-1 legacy=1024 flags=0 samples=1 hr=00000000
+9304984 tid=424 ExecuteCommandLists begin lists=1
+9304984 tid=424 ExecuteCommandLists end lists=1
+9304984 tid=424 ExecuteCommandLists begin lists=1
+9304984 tid=424 ExecuteCommandLists end lists=1
+9304984 tid=424 Barrier begin groups=1
+9304984 tid=424 Barrier end legacy=2
+9304984 tid=424 ExecuteCommandLists begin lists=1
+9304984 tid=424 ExecuteCommandLists end lists=1
+9304984 tid=424 Barrier begin groups=1
+9304984 tid=424 Barrier end legacy=1
+9304984 tid=424 Barrier begin groups=1
+9304984 tid=424 Barrier end legacy=1
+9304984 tid=424 ExecuteCommandLists begin lists=1
+9304984 tid=424 ExecuteCommandLists end lists=1
+9305015 tid=424 Barrier begin groups=1
+9305015 tid=424 Barrier end legacy=1
+9305015 tid=424 ExecuteCommandLists begin lists=1
+9305015 tid=424 ExecuteCommandLists end lists=1
+9305015 tid=424 Barrier begin groups=1
+9305015 tid=424 Barrier end legacy=1
+9305015 tid=424 ExecuteCommandLists begin lists=2
+9305015 tid=424 ExecuteCommandLists end lists=2
+9305015 tid=424 ExecuteCommandLists begin lists=1
+9305015 tid=424 ExecuteCommandLists end lists=1
+9305015 tid=424 Barrier begin groups=1
+9305015 tid=424 Barrier end legacy=1
+9305015 tid=424 Barrier begin groups=1
+9305015 tid=424 Barrier end legacy=1
+9305015 tid=424 ExecuteCommandLists begin lists=1
+9305015 tid=424 ExecuteCommandLists end lists=1
+9305015 tid=24704 CreatePlacedResource2 native placed resource dim=1 format=0 layout=-1 legacy=2755 flags=0 samples=1 hr=00000000
+9305046 tid=424 Barrier begin groups=1
+9305046 tid=424 Barrier end legacy=1
+9305046 tid=424 ExecuteCommandLists begin lists=1
+9305046 tid=424 ExecuteCommandLists end lists=1
+9305046 tid=424 Barrier begin groups=1
+9305046 tid=424 Barrier end legacy=1
+9305046 tid=424 ExecuteCommandLists begin lists=2
+9305046 tid=424 ExecuteCommandLists end lists=2
+9305046 tid=424 ExecuteCommandLists begin lists=1
+9305046 tid=424 ExecuteCommandLists end lists=1
+9305046 tid=424 Barrier begin groups=1
+9305046 tid=424 Barrier end legacy=1
+9305046 tid=424 Barrier begin groups=1
+9305046 tid=424 Barrier end legacy=1
+9305046 tid=424 ExecuteCommandLists begin lists=1
+9305046 tid=424 ExecuteCommandLists end lists=1
+9305078 tid=424 Barrier begin groups=1
+9305078 tid=424 Barrier end legacy=1
+9305078 tid=424 ExecuteCommandLists begin lists=1
+9305078 tid=424 ExecuteCommandLists end lists=1
+9305078 tid=424 Barrier begin groups=1
+9305078 tid=424 Barrier end legacy=61
+9305078 tid=424 ExecuteCommandLists begin lists=2
+9305078 tid=424 ExecuteCommandLists end lists=2
+9305078 tid=424 ExecuteCommandLists begin lists=1
+9305078 tid=424 ExecuteCommandLists end lists=1
+9305078 tid=424 Barrier begin groups=1
+9305078 tid=424 Barrier end legacy=1
+9305078 tid=424 Barrier begin groups=1
+9305078 tid=424 Barrier end legacy=1
+9305078 tid=424 ExecuteCommandLists begin lists=1
+9305078 tid=424 ExecuteCommandLists end lists=1
+9305109 tid=424 Barrier begin groups=1
+9305109 tid=424 Barrier end legacy=1
+9305109 tid=424 ExecuteCommandLists begin lists=1
+9305109 tid=424 ExecuteCommandLists end lists=1
+9305109 tid=424 Barrier begin groups=1
+9305109 tid=424 Barrier end legacy=88
+9305109 tid=424 ExecuteCommandLists begin lists=2
+9305109 tid=424 ExecuteCommandLists end lists=2
+9305109 tid=424 ExecuteCommandLists begin lists=1
+9305109 tid=424 ExecuteCommandLists end lists=1
+9305109 tid=424 Barrier begin groups=1
+9305109 tid=424 Barrier end legacy=1
+9305109 tid=424 Barrier begin groups=1
+9305109 tid=424 Barrier end legacy=1
+9305109 tid=424 ExecuteCommandLists begin lists=1
+9305109 tid=424 ExecuteCommandLists end lists=1
+9305140 tid=424 Barrier begin groups=1
+9305140 tid=424 Barrier end legacy=1
+9305140 tid=424 ExecuteCommandLists begin lists=1
+9305140 tid=424 ExecuteCommandLists end lists=1
+9305140 tid=424 Barrier begin groups=1
+9305140 tid=424 Barrier end legacy=77
+9305140 tid=424 ExecuteCommandLists begin lists=2
+9305140 tid=424 ExecuteCommandLists end lists=2
+9305140 tid=424 ExecuteCommandLists begin lists=1
+9305140 tid=424 ExecuteCommandLists end lists=1
+9305140 tid=424 ExecuteCommandLists begin lists=1
+9305140 tid=424 ExecuteCommandLists end lists=1
+9305140 tid=424 Barrier begin groups=1
+9305140 tid=424 Barrier end legacy=1
+9305140 tid=424 ExecuteCommandLists begin lists=1
+9305140 tid=424 ExecuteCommandLists end lists=1
+9305140 tid=424 Barrier begin groups=1
+9305140 tid=424 Barrier end legacy=1
+9305140 tid=424 Barrier begin groups=1
+9305140 tid=424 Barrier end legacy=1
+9305140 tid=424 ExecuteCommandLists begin lists=1
+9305140 tid=424 ExecuteCommandLists end lists=1
+9305171 tid=424 Barrier begin groups=1
+9305171 tid=424 Barrier end legacy=1
+9305171 tid=424 ExecuteCommandLists begin lists=1
+9305171 tid=424 ExecuteCommandLists end lists=1
+9305171 tid=424 Barrier begin groups=1
+9305171 tid=424 Barrier end legacy=54
+9305171 tid=424 ExecuteCommandLists begin lists=2
+9305171 tid=424 ExecuteCommandLists end lists=2
+9305171 tid=424 ExecuteCommandLists begin lists=1
+9305171 tid=424 ExecuteCommandLists end lists=1
+9305171 tid=424 ExecuteCommandLists begin lists=1
+9305171 tid=424 ExecuteCommandLists end lists=1
+9305171 tid=424 Barrier begin groups=1
+9305171 tid=424 Barrier end legacy=1
+9305171 tid=424 ExecuteCommandLists begin lists=1
+9305171 tid=424 ExecuteCommandLists end lists=1
+9305171 tid=424 Barrier begin groups=1
+9305171 tid=424 Barrier end legacy=1
+9305171 tid=424 Barrier begin groups=1
+9305171 tid=424 Barrier end legacy=1
+9305171 tid=424 ExecuteCommandLists begin lists=1
+9305171 tid=424 ExecuteCommandLists end lists=1
+9305203 tid=24704 ExecuteCommandLists begin lists=1
+9305203 tid=24704 ExecuteCommandLists end lists=1
+9305203 tid=424 Barrier begin groups=1
+9305203 tid=424 Barrier end legacy=1
+9305203 tid=424 ExecuteCommandLists begin lists=1
+9305203 tid=424 ExecuteCommandLists end lists=1
+9305203 tid=424 Barrier begin groups=1
+9305218 tid=424 Barrier end legacy=22
+9305218 tid=424 ExecuteCommandLists begin lists=2
+9305218 tid=424 ExecuteCommandLists end lists=2
+9305218 tid=424 ExecuteCommandLists begin lists=1
+9305218 tid=424 ExecuteCommandLists end lists=1
+9305218 tid=424 Barrier begin groups=1
+9305218 tid=424 Barrier end legacy=1
+9305218 tid=424 Barrier begin groups=1
+9305218 tid=424 Barrier end legacy=1
+9305218 tid=424 ExecuteCommandLists begin lists=1
+9305218 tid=424 ExecuteCommandLists end lists=1
+9305250 tid=424 Barrier begin groups=1
+9305250 tid=424 Barrier end legacy=1
+9305250 tid=424 Barrier begin groups=1
+9305250 tid=424 Barrier end legacy=18
+9305250 tid=424 Barrier begin groups=1
+9305250 tid=424 Barrier end legacy=1
+9305250 tid=424 Barrier begin groups=1
+9305250 tid=424 Barrier end legacy=1
+9305281 tid=424 Barrier begin groups=1
+9305281 tid=424 Barrier end legacy=1
+9305281 tid=424 Barrier begin groups=1
+9305281 tid=424 Barrier end legacy=4
+9305281 tid=424 Barrier begin groups=1
+9305281 tid=424 Barrier end legacy=1
+9305281 tid=424 Barrier begin groups=1
+9305281 tid=424 Barrier end legacy=1
+9305312 tid=424 Barrier begin groups=1
+9305312 tid=424 Barrier end legacy=1
+9305312 tid=424 Barrier begin groups=1
+9305312 tid=424 Barrier end legacy=1
+9305312 tid=424 Barrier begin groups=1
+9305312 tid=424 Barrier end legacy=1
+9305312 tid=23316 Created #387 CreateCommittedResource3 res=00000257910cfc00 out=00000257910cfc00 format=28 flags=5 samples=1 state=8 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9305343 tid=424 Barrier begin groups=1
+9305343 tid=424 Barrier end legacy=1
+9305343 tid=424 Barrier begin groups=1
+9305343 tid=424 Barrier end legacy=1
+9305343 tid=424 Barrier begin groups=1
+9305343 tid=424 Barrier end legacy=1
+9305375 tid=424 Barrier begin groups=1
+9305375 tid=424 Barrier end legacy=1
+9305375 tid=424 Barrier begin groups=1
+9305375 tid=424 Barrier end legacy=1
+9305375 tid=424 Barrier begin groups=1
+9305375 tid=424 Barrier end legacy=1
+9305375 tid=424 Barrier begin groups=1
+9305375 tid=424 Barrier end legacy=1
+9305406 tid=424 Barrier begin groups=1
+9305406 tid=424 Barrier end legacy=1
+9305406 tid=424 Barrier begin groups=1
+9305406 tid=424 Barrier end legacy=89
+9305406 tid=424 Barrier begin groups=1
+9305406 tid=424 Barrier end legacy=2
+9305406 tid=424 Barrier begin groups=1
+9305406 tid=424 Barrier end legacy=1
+9305406 tid=424 Barrier begin groups=1
+9305406 tid=424 Barrier end legacy=1
+9305406 tid=424 Barrier begin groups=1
+9305406 tid=424 Barrier end legacy=1
+9305437 tid=424 Barrier begin groups=1
+9305437 tid=424 Barrier end legacy=1
+9305437 tid=424 Barrier begin groups=1
+9305437 tid=424 Barrier end legacy=41
+9305437 tid=424 Barrier begin groups=1
+9305437 tid=424 Barrier end legacy=1
+9305437 tid=424 Barrier begin groups=1
+9305437 tid=424 Barrier end legacy=1
+9305453 tid=424 Barrier begin groups=1
+9305453 tid=424 Barrier end legacy=1
+9305484 tid=424 Barrier begin groups=1
+9305484 tid=424 Barrier end legacy=1
+9305484 tid=424 Barrier begin groups=1
+9305484 tid=424 Barrier end legacy=26
+9305484 tid=424 Barrier begin groups=1
+9305484 tid=424 Barrier end legacy=1
+9305484 tid=424 Barrier begin groups=1
+9305484 tid=424 Barrier end legacy=1
+9305515 tid=424 Barrier begin groups=1
+9305515 tid=424 Barrier end legacy=1
+9305515 tid=424 Barrier begin groups=1
+9305515 tid=424 Barrier end legacy=24
+9305515 tid=424 Barrier begin groups=1
+9305515 tid=424 Barrier end legacy=1
+9305515 tid=424 Barrier begin groups=1
+9305515 tid=424 Barrier end legacy=1
+9305515 tid=424 Barrier begin groups=1
+9305515 tid=424 Barrier end legacy=1
+9305515 tid=424 Barrier begin groups=1
+9305515 tid=424 Barrier end legacy=1
+9305546 tid=424 Barrier begin groups=1
+9305546 tid=424 Barrier end legacy=1
+9305546 tid=424 Barrier begin groups=1
+9305546 tid=424 Barrier end legacy=37
+9305546 tid=424 Barrier begin groups=1
+9305546 tid=424 Barrier end legacy=1
+9305546 tid=424 Barrier begin groups=1
+9305546 tid=424 Barrier end legacy=1
+9305578 tid=424 Barrier begin groups=1
+9305578 tid=424 Barrier end legacy=1
+9305578 tid=424 Barrier begin groups=1
+9305578 tid=424 Barrier end legacy=2
+9305578 tid=424 Barrier begin groups=1
+9305578 tid=424 Barrier end legacy=1
+9305578 tid=424 Barrier begin groups=1
+9305578 tid=424 Barrier end legacy=1
+9305609 tid=424 Barrier begin groups=1
+9305609 tid=424 Barrier end legacy=1
+9305609 tid=424 Barrier begin groups=1
+9305609 tid=424 Barrier end legacy=1
+9305609 tid=424 Barrier begin groups=1
+9305609 tid=424 Barrier end legacy=1
+9305640 tid=424 Barrier begin groups=1
+9305640 tid=424 Barrier end legacy=1
+9305640 tid=424 Barrier begin groups=1
+9305640 tid=424 Barrier end legacy=1
+9307015 tid=23316 D3D12CreateDevice begin level=b000 create
+9307015 tid=23316 D3D12CreateDevice end hr=00000000
+9307015 tid=23316 adapter 1002:1638 dedicated=519847936 shared=12516358144
+9307015 tid=23316 native DXGI memory segment=0 hr=00000000 budget=12230899712 usage=882733056 available=6249667584 reserved=0
+9307015 tid=23316 native DXGI memory segment=1 hr=00000000 budget=0 usage=0 available=0 reserved=0
+9307015 tid=23316 native enhanced=0 culled=0 relaxed=0 (feature result unchanged)
+9333687 tid=23316 Created #645 CreateCommittedResource3 res=000002579638be20 out=000002579638be20 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333687 tid=23316 Pattern type=1 queue=0 sync=200/10 access=400/80 layout=8/6 flags=100 placed=1
+9333687 tid=11584 Created #647 CreateCommittedResource3 res=0000025784a50160 out=0000025784a50160 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333687 tid=11584 Created #649 CreateCommittedResource3 res=0000025784a51770 out=0000025784a51770 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333687 tid=11584 Created #651 CreateCommittedResource3 res=0000025791ae4960 out=0000025791ae4960 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333687 tid=11584 Created #653 CreateCommittedResource3 res=00000257910ce5f0 out=00000257910ce5f0 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333687 tid=11584 Created #655 CreateCommittedResource3 res=0000025796d5eeb0 out=0000025796d5eeb0 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333687 tid=11584 Created #656 CreateCommittedResource3 res=0000025796d604c0 out=0000025796d604c0 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333687 tid=11584 Pattern type=1 queue=0 sync=2010/40 access=80/8 layout=6/2 flags=1100 placed=0
+9333687 tid=11584 Pattern type=1 queue=0 sync=2010/1000 access=80/10 layout=6/3 flags=5100 placed=1
+9333687 tid=11584 Pattern type=1 queue=0 sync=1000/2010 access=10/80 layout=3/6 flags=5100 placed=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=54 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=54 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=54 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=54 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=54 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333703 tid=424 Created #674 CreatePlacedResource2 res=0000025796d791e0 out=0000025796d791e0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333703 tid=424 Created #675 CreatePlacedResource2 res=0000025796d77bd0 out=0000025796d77bd0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333703 tid=424 Created #676 CreatePlacedResource2 res=0000025796d7d410 out=0000025796d7d410 format=10 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=10 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333703 tid=424 Created #677 CreatePlacedResource2 res=00000257a1f1c000 out=00000257a1f1c000 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333703 tid=424 Created #678 CreatePlacedResource2 res=0000025795af0790 out=0000025795af0790 format=19 flags=2 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=19 layout=6 legacy=192 flags=2 samples=1 hr=00000000
+9333703 tid=424 Created #679 CreatePlacedResource2 res=00000257a1f17dd0 out=00000257a1f17dd0 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333703 tid=424 Created #680 CreatePlacedResource2 res=00000257a1f1d610 out=00000257a1f1d610 format=10 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=10 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333703 tid=424 Created #681 CreatePlacedResource2 res=00000257a1f193e0 out=00000257a1f193e0 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333703 tid=424 Created #682 CreatePlacedResource2 res=00000257a1f1a9f0 out=00000257a1f1a9f0 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333703 tid=424 Created #683 CreatePlacedResource2 res=00000257a1f22e50 out=00000257a1f22e50 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333703 tid=424 Created #684 CreatePlacedResource2 res=00000257a1f21840 out=00000257a1f21840 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333703 tid=424 Created #685 CreatePlacedResource2 res=00000257a1f1ec20 out=00000257a1f1ec20 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333703 tid=424 Created #686 CreatePlacedResource2 res=00000257a1f20230 out=00000257a1f20230 format=61 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=61 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333703 tid=424 Created #687 CreatePlacedResource2 res=00000257a1f24460 out=00000257a1f24460 format=61 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=61 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333703 tid=424 Created #688 CreatePlacedResource2 res=00000257a1f29ca0 out=00000257a1f29ca0 format=24 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=24 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333703 tid=424 Created #689 CreatePlacedResource2 res=00000257a1f25a70 out=00000257a1f25a70 format=24 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333703 tid=424 CreatePlacedResource2 native placed resource dim=3 format=24 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333703 tid=424 Pattern type=1 queue=0 sync=1/2010 access=80000000/80 layout=-1/6 flags=5101 placed=1
+9333703 tid=424 Barrier activated aliased texture #0 init=1
+9333703 tid=424 Pattern type=1 queue=0 sync=0/20 access=80000000/20 layout=6/4 flags=2100 placed=1
+9333703 tid=424 Pattern type=1 queue=0 sync=20/2010 access=20/80 layout=4/6 flags=2100 placed=1
+9333703 tid=424 Pattern type=1 queue=0 sync=2010/0 access=80/80000000 layout=6/-1 flags=5100 placed=1
+9333703 tid=424 Barrier activated aliased texture #1 init=1
+9333703 tid=424 Barrier activated aliased texture #2 init=1
+9333703 tid=424 Barrier activated aliased texture #3 init=1
+9333703 tid=424 Barrier activated aliased texture #4 init=1
+9333703 tid=424 Barrier activated aliased texture #5 init=1
+9333703 tid=424 Barrier activated aliased texture #6 init=1
+9333703 tid=424 Barrier activated aliased texture #7 init=1
+9333703 tid=424 Barrier activated aliased texture #8 init=1
+9333703 tid=424 Barrier activated aliased texture #9 init=1
+9333703 tid=424 Barrier activated aliased texture #10 init=1
+9333703 tid=424 Pattern type=2 queue=0 sync=1/200 access=10/400 layout=1/0 flags=0 placed=0
+9333703 tid=424 Pattern type=2 queue=0 sync=200/1 access=400/10 layout=1/0 flags=0 placed=0
+9333703 tid=424 Pattern type=1 queue=0 sync=1/2000 access=80000000/80 layout=-1/6 flags=4101 placed=1
+9333703 tid=424 Pattern type=1 queue=0 sync=1/2010 access=80000000/80 layout=-1/6 flags=4101 placed=1
+9333703 tid=424 Pattern type=2 queue=0 sync=1000/200 access=2/400 layout=1/0 flags=0 placed=0
+9333703 tid=424 Barrier activated aliased texture #11 init=0
+9333703 tid=424 Barrier activated aliased texture #12 init=0
+9333703 tid=424 Barrier activated aliased texture #13 init=0
+9333703 tid=424 Barrier activated aliased texture #14 init=0
+9333703 tid=424 Barrier activated aliased texture #15 init=0
+9333703 tid=424 Barrier activated aliased texture #16 init=0
+9333703 tid=424 Barrier activated aliased texture #17 init=0
+9333703 tid=424 Barrier activated aliased texture #18 init=0
+9333703 tid=424 Barrier activated aliased texture #19 init=0
+9333703 tid=424 Barrier activated aliased texture #20 init=0
+9333703 tid=424 Barrier activated aliased texture #21 init=0
+9333703 tid=424 Barrier activated aliased texture #22 init=0
+9333703 tid=424 Barrier activated aliased texture #23 init=0
+9333703 tid=424 Barrier activated aliased texture #24 init=0
+9333703 tid=424 Barrier activated aliased texture #25 init=0
+9333703 tid=424 Barrier activated aliased texture #26 init=0
+9333703 tid=424 Barrier activated aliased texture #27 init=0
+9333703 tid=424 Pattern type=2 queue=0 sync=200/1000 access=400/2 layout=1/0 flags=0 placed=0
+9333703 tid=424 Pattern type=1 queue=0 sync=2000/1000 access=80/10 layout=6/3 flags=4100 placed=1
+9333703 tid=424 Pattern type=1 queue=0 sync=1000/2000 access=10/80 layout=3/6 flags=4100 placed=1
+9333703 tid=424 Pattern type=1 queue=0 sync=2010/1000 access=80/10 layout=6/3 flags=4100 placed=1
+9333703 tid=424 Pattern type=1 queue=0 sync=1000/1000 access=10/10 layout=3/3 flags=4100 placed=1
+9333718 tid=424 Pattern type=1 queue=0 sync=1000/2010 access=10/80 layout=3/6 flags=4100 placed=1
+9333718 tid=424 Pattern type=2 queue=0 sync=2010/200 access=80/400 layout=1/0 flags=0 placed=0
+9333718 tid=424 Pattern type=2 queue=0 sync=200/1000 access=400/10 layout=1/0 flags=0 placed=0
+9333718 tid=424 Pattern type=2 queue=0 sync=1000/2010 access=10/80 layout=1/0 flags=0 placed=0
+9333718 tid=424 Pattern type=1 queue=0 sync=2010/200 access=80/800 layout=6/7 flags=5000 placed=1
+9333718 tid=424 Pattern type=1 queue=0 sync=200/2010 access=800/80 layout=7/6 flags=5000 placed=1
+9333718 tid=424 Pattern type=1 queue=0 sync=40/2010 access=8/80 layout=2/6 flags=5000 placed=1
+9333718 tid=424 Pattern type=1 queue=0 sync=2000/0 access=80/80000000 layout=6/-1 flags=4100 placed=1
+9333718 tid=424 Pattern type=1 queue=0 sync=1/2010 access=80000000/80 layout=-1/6 flags=2101 placed=1
+9333718 tid=424 Barrier activated aliased texture #28 init=1
+9333718 tid=424 Barrier activated aliased texture #29 init=1
+9333718 tid=424 Barrier activated aliased texture #30 init=2
+9333718 tid=424 Barrier activated aliased texture #31 init=1
+9333718 tid=424 Barrier activated aliased texture #32 init=1
+9333718 tid=424 Pattern type=1 queue=0 sync=2010/1000 access=80/10 layout=6/3 flags=4100 placed=0
+9333718 tid=424 Pattern type=1 queue=0 sync=1000/2010 access=10/80 layout=3/6 flags=4100 placed=0
+9333718 tid=424 Pattern type=1 queue=0 sync=1/2010 access=0/80 layout=0/6 flags=1100 placed=0
+9333734 tid=424 Pattern type=1 queue=0 sync=2010/0 access=80/80000000 layout=6/-1 flags=2100 placed=1
+9333734 tid=424 Pattern type=1 queue=0 sync=2010/0 access=80/80000000 layout=6/-1 flags=4100 placed=1
+9333734 tid=424 Barrier activated aliased texture #33 init=1
+9333734 tid=424 Barrier activated aliased texture #34 init=1
+9333734 tid=424 Barrier activated aliased texture #35 init=1
+9333734 tid=424 Barrier activated aliased texture #36 init=1
+9333734 tid=424 Barrier activated aliased texture #37 init=1
+9333734 tid=424 Barrier activated aliased texture #38 init=1
+9333734 tid=424 Barrier activated aliased texture #39 init=1
+9333734 tid=424 Barrier activated aliased texture #40 init=1
+9333734 tid=424 Barrier activated aliased texture #41 init=1
+9333734 tid=424 Barrier activated aliased texture #42 init=1
+9333734 tid=424 Barrier activated aliased texture #43 init=1
+9333734 tid=424 Barrier activated aliased texture #44 init=0
+9333734 tid=424 Barrier activated aliased texture #45 init=0
+9333734 tid=424 Barrier activated aliased texture #46 init=0
+9333734 tid=424 Barrier activated aliased texture #47 init=0
+9333734 tid=424 Barrier activated aliased texture #48 init=0
+9333734 tid=424 Barrier activated aliased texture #49 init=0
+9333734 tid=424 Barrier activated aliased texture #50 init=0
+9333734 tid=424 Barrier activated aliased texture #51 init=0
+9333734 tid=424 Barrier activated aliased texture #52 init=0
+9333734 tid=424 Barrier activated aliased texture #53 init=0
+9333734 tid=424 Barrier activated aliased texture #54 init=0
+9333734 tid=424 Barrier activated aliased texture #55 init=0
+9333734 tid=424 Barrier activated aliased texture #56 init=0
+9333734 tid=424 Barrier activated aliased texture #57 init=0
+9333734 tid=424 Barrier activated aliased texture #58 init=0
+9333734 tid=424 Barrier activated aliased texture #59 init=0
+9333734 tid=424 Barrier activated aliased texture #60 init=0
+9333750 tid=424 Barrier activated aliased texture #61 init=1
+9333750 tid=424 Barrier activated aliased texture #62 init=1
+9333750 tid=424 Barrier activated aliased texture #63 init=2
+9333750 tid=424 Barrier activated aliased texture #64 init=1
+9333796 tid=23316 Created #690 CreateCommittedResource3 res=0000025797d2e1c0 out=0000025797d2e1c0 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333796 tid=23316 Created #691 CreateCommittedResource3 res=0000025797d36e10 out=0000025797d36e10 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333796 tid=23316 Created #692 CreateCommittedResource3 res=00000257a1f28690 out=00000257a1f28690 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333796 tid=23316 Created #693 CreateCommittedResource3 res=0000025784a98a10 out=0000025784a98a10 format=19 flags=2 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333796 tid=23316 Created #694 CreateCommittedResource3 res=00000257a1f2f4e0 out=00000257a1f2f4e0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333796 tid=23316 Created #695 CreateCommittedResource3 res=00000257a1f2b2b0 out=00000257a1f2b2b0 format=62 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333796 tid=23316 Created #696 CreateCommittedResource3 res=00000257a1f2ded0 out=00000257a1f2ded0 format=62 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333796 tid=23316 Created #697 CreateCommittedResource3 res=00000257a1f32100 out=00000257a1f32100 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333796 tid=23316 Created #698 CreateCommittedResource3 res=00000257acbe9b60 out=00000257acbe9b60 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333796 tid=23316 Created #699 CreateCommittedResource3 res=00000257a1f33710 out=00000257a1f33710 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333796 tid=23316 Created #700 CreateCommittedResource3 res=00000257a1f34d20 out=00000257a1f34d20 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333796 tid=23316 Created #701 CreateCommittedResource3 res=00000257a1f30af0 out=00000257a1f30af0 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333812 tid=23316 Created #702 CreateCommittedResource3 res=00000257a1f3a560 out=00000257a1f3a560 format=34 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333812 tid=13092 Created #703 CreateCommittedResource3 res=00000257a1f37940 out=00000257a1f37940 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333812 tid=13092 Created #705 CreateCommittedResource3 res=00000257a1f3bb70 out=00000257a1f3bb70 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333812 tid=13092 Created #707 CreateCommittedResource3 res=00000257a1f38f50 out=00000257a1f38f50 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333828 tid=13092 Created #709 CreateCommittedResource3 res=00000257a1f3e790 out=00000257a1f3e790 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333828 tid=13092 Created #711 CreateCommittedResource3 res=00000257a1f3fda0 out=00000257a1f3fda0 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333828 tid=13092 Created #712 CreateCommittedResource3 res=00000257a1f455e0 out=00000257a1f455e0 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=54 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=54 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=54 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=54 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=54 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9333843 tid=424 Created #730 CreatePlacedResource2 res=00000257a1f49810 out=00000257a1f49810 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333843 tid=424 Created #731 CreatePlacedResource2 res=00000257a1f4da40 out=00000257a1f4da40 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333843 tid=424 Created #732 CreatePlacedResource2 res=00000257a1f50660 out=00000257a1f50660 format=10 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=10 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333843 tid=424 Created #733 CreatePlacedResource2 res=00000257a1f51c70 out=00000257a1f51c70 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333843 tid=424 Created #734 CreatePlacedResource2 res=0000025795af0790 out=0000025795af0790 format=19 flags=2 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=19 layout=6 legacy=192 flags=2 samples=1 hr=00000000
+9333843 tid=424 Created #735 CreatePlacedResource2 res=00000257a1f53280 out=00000257a1f53280 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333843 tid=424 Created #736 CreatePlacedResource2 res=00000257a1f4f050 out=00000257a1f4f050 format=10 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=10 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333843 tid=424 Created #737 CreatePlacedResource2 res=00000257a1f54890 out=00000257a1f54890 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333843 tid=424 Created #738 CreatePlacedResource2 res=00000257a1f55ea0 out=00000257a1f55ea0 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333843 tid=424 Created #739 CreatePlacedResource2 res=0000025796d65d00 out=0000025796d65d00 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333843 tid=424 Created #740 CreatePlacedResource2 res=0000025796d646f0 out=0000025796d646f0 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333843 tid=424 Created #741 CreatePlacedResource2 res=0000025796d61ad0 out=0000025796d61ad0 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333843 tid=424 Created #742 CreatePlacedResource2 res=0000025796d6b540 out=0000025796d6b540 format=61 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=61 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333843 tid=424 Created #743 CreatePlacedResource2 res=0000025796d67310 out=0000025796d67310 format=61 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=61 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333843 tid=424 Created #744 CreatePlacedResource2 res=0000025796d68920 out=0000025796d68920 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=28 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333843 tid=424 Created #745 CreatePlacedResource2 res=0000025796d6cb50 out=0000025796d6cb50 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9333843 tid=424 CreatePlacedResource2 native placed resource dim=3 format=28 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9333843 tid=424 Barrier activated aliased texture #128 init=1
+9333984 tid=424 Barrier activated aliased texture #256 init=0
+9334234 tid=424 Barrier activated aliased texture #512 init=0
+9334484 tid=424 Barrier activated aliased texture #1024 init=1
+9335000 tid=424 Barrier activated aliased texture #2048 init=1
+9336046 tid=424 Barrier activated aliased texture #4096 init=1
+9338109 tid=424 Barrier activated aliased texture #8192 init=1
+9342250 tid=424 Barrier activated aliased texture #16384 init=0
+9350515 tid=424 Barrier activated aliased texture #32768 init=1
+9367156 tid=424 Barrier activated aliased texture #65536 init=1
+9391125 tid=23316 Created #756 CreateCommittedResource3 res=00000257910d3e30 out=00000257910d3e30 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9394265 tid=23316 Created #761 CreateCommittedResource3 res=00000257c65ac0c0 out=00000257c65ac0c0 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397140 tid=23316 Created #1109 CreateCommittedResource3 res=00000257f4b3eec0 out=00000257f4b3eec0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397140 tid=23316 Created #1111 CreateCommittedResource3 res=00000257998c8350 out=00000257998c8350 format=39 flags=2 samples=1 state=16 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397140 tid=23316 Created #1112 CreateCommittedResource3 res=00000257d52b3800 out=00000257d52b3800 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397140 tid=23316 Created #1113 CreateCommittedResource3 res=00000257d52b01e0 out=00000257d52b01e0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397140 tid=23316 Created #1114 CreateCommittedResource3 res=00000257f4b432f0 out=00000257f4b432f0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397140 tid=23316 Created #1116 CreateCommittedResource3 res=00000257998caf70 out=00000257998caf70 format=39 flags=2 samples=1 state=16 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397156 tid=23316 Created #1117 CreateCommittedResource3 res=00000257d52ae6d0 out=00000257d52ae6d0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397156 tid=23316 Created #1118 CreateCommittedResource3 res=00000257d52b8930 out=00000257d52b8930 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397156 tid=23316 Created #1119 CreateCommittedResource3 res=00000257f4b47720 out=00000257f4b47720 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397156 tid=23316 Created #1120 CreateCommittedResource3 res=00000257f4b4bb50 out=00000257f4b4bb50 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397156 tid=23316 Created #1121 CreateCommittedResource3 res=00000257f4b4ff80 out=00000257f4b4ff80 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397156 tid=23316 Created #1122 CreateCommittedResource3 res=00000257f4b543b0 out=00000257f4b543b0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397171 tid=23316 Created #1123 CreateCommittedResource3 res=00000257f4866aa0 out=00000257f4866aa0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397171 tid=23316 Created #1124 CreateCommittedResource3 res=00000257f486dec0 out=00000257f486dec0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397171 tid=23316 Created #1125 CreateCommittedResource3 res=00000257f4b587e0 out=00000257f4b587e0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397171 tid=23316 Created #1126 CreateCommittedResource3 res=00000257d52ba440 out=00000257d52ba440 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397171 tid=23316 Created #1127 CreateCommittedResource3 res=00000257d52b5310 out=00000257d52b5310 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397187 tid=23316 Created #1128 CreateCommittedResource3 res=00000257f4938ce0 out=00000257f4938ce0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397187 tid=23316 Created #1129 CreateCommittedResource3 res=00000257998c6d40 out=00000257998c6d40 format=39 flags=2 samples=1 state=16 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397187 tid=23316 Created #1130 CreateCommittedResource3 res=00000257f493d110 out=00000257f493d110 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397187 tid=23316 Created #1131 CreateCommittedResource3 res=00000257f4940580 out=00000257f4940580 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397187 tid=23316 Created #1133 CreateCommittedResource3 res=00000257998d07b0 out=00000257998d07b0 format=39 flags=2 samples=1 state=16 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397765 tid=23316 Created #1135 CreateCommittedResource3 res=00000257998da220 out=00000257998da220 format=27 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9397765 tid=23316 Created #1136 CreateCommittedResource3 res=00000257998d5ff0 out=00000257998d5ff0 format=28 flags=1 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398156 tid=424 CreatePlacedResource2 native placed resource dim=1 format=0 layout=-1 legacy=0 flags=4 samples=1 hr=00000000
+9398156 tid=424 Created #1145 CreatePlacedResource2 res=00000257f9f07680 out=00000257f9f07680 format=39 flags=2 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9398156 tid=424 CreatePlacedResource2 native placed resource dim=3 format=39 layout=6 legacy=192 flags=2 samples=1 hr=00000000
+9398156 tid=424 Created #1146 CreatePlacedResource2 res=00000257f9f06070 out=00000257f9f06070 format=39 flags=2 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9398156 tid=424 CreatePlacedResource2 native placed resource dim=3 format=39 layout=6 legacy=192 flags=2 samples=1 hr=00000000
+9398156 tid=424 Created #1147 CreatePlacedResource2 res=00000257f9f03450 out=00000257f9f03450 format=39 flags=2 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9398156 tid=424 CreatePlacedResource2 native placed resource dim=3 format=39 layout=6 legacy=192 flags=2 samples=1 hr=00000000
+9398156 tid=424 Created #1148 CreatePlacedResource2 res=00000257f9f08c90 out=00000257f9f08c90 format=39 flags=2 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9398156 tid=424 CreatePlacedResource2 native placed resource dim=3 format=39 layout=6 legacy=192 flags=2 samples=1 hr=00000000
+9398171 tid=424 Created #1149 CreatePlacedResource2 res=00000257f9f04a60 out=00000257f9f04a60 format=39 flags=2 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9398171 tid=424 CreatePlacedResource2 native placed resource dim=3 format=39 layout=6 legacy=192 flags=2 samples=1 hr=00000000
+9398171 tid=424 CreatePlacedResource2 native placed resource dim=1 format=0 layout=-1 legacy=0 flags=4 samples=1 hr=00000000
+9398171 tid=424 Created #1150 CreatePlacedResource2 res=00000257f9f0ca70 out=00000257f9f0ca70 format=39 flags=2 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9398171 tid=424 CreatePlacedResource2 native placed resource dim=3 format=39 layout=6 legacy=192 flags=2 samples=1 hr=00000000
+9398171 tid=424 Created #1151 CreatePlacedResource2 res=00000257f9f0b460 out=00000257f9f0b460 format=39 flags=2 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9398171 tid=424 CreatePlacedResource2 native placed resource dim=3 format=39 layout=6 legacy=192 flags=2 samples=1 hr=00000000
+9398171 tid=424 Created #1152 CreatePlacedResource2 res=00000257f9f0f690 out=00000257f9f0f690 format=39 flags=2 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9398171 tid=424 CreatePlacedResource2 native placed resource dim=3 format=39 layout=6 legacy=192 flags=2 samples=1 hr=00000000
+9398171 tid=424 Created #1153 CreateCommittedResource3 res=000002579b2bd8a0 out=000002579b2bd8a0 format=28 flags=1 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398171 tid=424 Created #1154 CreateCommittedResource3 res=00000257f9f10ca0 out=00000257f9f10ca0 format=39 flags=2 samples=1 state=16 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398171 tid=424 Created #1155 CreateCommittedResource3 res=00000257f9f122b0 out=00000257f9f122b0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398171 tid=424 Created #1156 CreateCommittedResource3 res=00000257f9f0e080 out=00000257f9f0e080 format=26 flags=5 samples=1 state=4 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398187 tid=424 Created #1157 CreateCommittedResource3 res=00000257f9f164e0 out=00000257f9f164e0 format=39 flags=2 samples=1 state=16 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398187 tid=424 Created #1158 CreateCommittedResource3 res=00000257f9f17af0 out=00000257f9f17af0 format=61 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398187 tid=424 Created #1159 CreateCommittedResource3 res=00000257c2a97fb0 out=00000257c2a97fb0 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398187 tid=424 Created #1160 CreateCommittedResource3 res=00000257f9f138c0 out=00000257f9f138c0 format=39 flags=2 samples=1 state=16 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398187 tid=424 Created #1163 CreateCommittedResource3 res=00000257c2a92580 out=00000257c2a92580 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398203 tid=424 Created #1164 CreateCommittedResource3 res=00000257f9f19100 out=00000257f9f19100 format=39 flags=2 samples=1 state=16 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398203 tid=424 Pattern type=2 queue=0 sync=3a14/1000 access=a87/10 layout=1/0 flags=0 placed=0
+9398218 tid=424 Pattern type=2 queue=0 sync=200/2010 access=400/80 layout=1/0 flags=0 placed=0
+9398234 tid=424 Created #1166 CreateCommittedResource3 res=00000257f9f14ed0 out=00000257f9f14ed0 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398234 tid=424 Created #1167 CreateCommittedResource3 res=0000025814882090 out=0000025814882090 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398234 tid=424 Created #1168 CreateCommittedResource3 res=00000258148878d0 out=00000258148878d0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398234 tid=424 Created #1169 CreateCommittedResource3 res=00000258148836a0 out=00000258148836a0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398234 tid=424 Created #1170 CreateCommittedResource3 res=0000025814884cb0 out=0000025814884cb0 format=34 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398250 tid=424 Pattern type=2 queue=0 sync=1/200 access=a87/400 layout=1/0 flags=0 placed=0
+9398250 tid=424 Pattern type=2 queue=0 sync=200/1 access=400/a87 layout=1/0 flags=0 placed=0
+9398859 tid=24704 Created #1251 CreateCommittedResource3 res=00000258152cbde0 out=00000258152cbde0 format=1 flags=1 samples=1 state=4 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398875 tid=24704 Created #1252 CreateCommittedResource3 res=00000257d52d0410 out=00000257d52d0410 format=61 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398875 tid=24704 Created #1253 CreateCommittedResource3 res=00000257d52d7050 out=00000257d52d7050 format=10 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398890 tid=24704 Created #1254 CreateCommittedResource3 res=00000257f4878cf0 out=00000257f4878cf0 format=10 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398890 tid=24704 Created #1256 CreateCommittedResource3 res=00000257f48752e0 out=00000257f48752e0 format=10 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398890 tid=24704 Created #1257 CreateCommittedResource3 res=00000257f4883b20 out=00000257f4883b20 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398890 tid=24704 Created #1258 CreateCommittedResource3 res=00000257f4887530 out=00000257f4887530 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398890 tid=24704 Created #1259 CreateCommittedResource3 res=00000257f488af40 out=00000257f488af40 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398890 tid=24704 Created #1260 CreateCommittedResource3 res=00000257d52ddc90 out=00000257d52ddc90 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398890 tid=24704 Created #1261 CreateCommittedResource3 res=00000257f4880110 out=00000257f4880110 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398890 tid=24704 Created #1262 CreateCommittedResource3 res=00000257d52da670 out=00000257d52da670 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398921 tid=24704 Created #1263 CreateCommittedResource3 res=00000258152cd3f0 out=00000258152cd3f0 format=1 flags=1 samples=1 state=4 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398921 tid=24704 Created #1264 CreateCommittedResource3 res=00000257d52df7a0 out=00000257d52df7a0 format=61 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398921 tid=24704 Created #1265 CreateCommittedResource3 res=00000257d52dc180 out=00000257d52dc180 format=10 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398921 tid=24704 Created #1266 CreateCommittedResource3 res=00000257f4899780 out=00000257f4899780 format=10 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398937 tid=24704 Created #1267 CreateCommittedResource3 res=00000257f488e950 out=00000257f488e950 format=10 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398937 tid=24704 Created #1268 CreateCommittedResource3 res=00000257f4895d70 out=00000257f4895d70 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398937 tid=24704 Created #1269 CreateCommittedResource3 res=00000257f4892360 out=00000257f4892360 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398937 tid=24704 Created #1270 CreateCommittedResource3 res=00000257f489d190 out=00000257f489d190 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398937 tid=24704 Created #1271 CreateCommittedResource3 res=00000257d52e12b0 out=00000257d52e12b0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398937 tid=24704 Created #1272 CreateCommittedResource3 res=00000258152a15c0 out=00000258152a15c0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9398937 tid=24704 Created #1273 CreateCommittedResource3 res=00000258151fc0c0 out=00000258151fc0c0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399140 tid=424 Created #1279 CreateCommittedResource3 res=000002582a741e10 out=000002582a741e10 format=54 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399140 tid=424 Created #1280 CreateCommittedResource3 res=000002582a743420 out=000002582a743420 format=54 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399546 tid=424 Created #1287 CreateCommittedResource3 res=00000257ed8909f0 out=00000257ed8909f0 format=54 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399546 tid=424 Created #1288 CreateCommittedResource3 res=00000257ed88c7c0 out=00000257ed88c7c0 format=54 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399703 tid=424 Created #1300 CreateCommittedResource3 res=00000257ef2791a0 out=00000257ef2791a0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399718 tid=424 Created #1304 CreateCommittedResource3 res=00000257998f1930 out=00000257998f1930 format=39 flags=2 samples=1 state=16 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399718 tid=424 Created #1306 CreateCommittedResource3 res=00000257ef27d1b0 out=00000257ef27d1b0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399734 tid=424 Created #1309 CreateCommittedResource3 res=00000257998f2f40 out=00000257998f2f40 format=39 flags=2 samples=1 state=16 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399750 tid=424 Created #1311 CreateCommittedResource3 res=00000258152011f0 out=00000258152011f0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399750 tid=424 Created #1313 CreateCommittedResource3 res=00000257ef2811c0 out=00000257ef2811c0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399750 tid=424 Created #1317 CreateCommittedResource3 res=00000257eef7efe0 out=00000257eef7efe0 format=39 flags=2 samples=1 state=16 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399750 tid=424 Created #1319 CreateCommittedResource3 res=000002581520b450 out=000002581520b450 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399765 tid=424 Created #1321 CreateCommittedResource3 res=000002579c53a4a0 out=000002579c53a4a0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399765 tid=5352 Created #1323 CreateCommittedResource3 res=000002582a678870 out=000002582a678870 format=49 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399765 tid=424 Created #1325 CreateCommittedResource3 res=000002579c53e4b0 out=000002579c53e4b0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399765 tid=5352 Created #1326 CreateCommittedResource3 res=00000258156748b0 out=00000258156748b0 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399781 tid=424 Created #1329 CreateCommittedResource3 res=000002579c5424c0 out=000002579c5424c0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9399781 tid=424 Created #1332 CreateCommittedResource3 res=000002579c552500 out=000002579c552500 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401031 tid=424 Created #1401 CreateCommittedResource3 res=00000257f1e6f720 out=00000257f1e6f720 format=62 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401031 tid=424 Created #1402 CreateCommittedResource3 res=00000257f1e72340 out=00000257f1e72340 format=62 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401046 tid=424 Created #1403 CreateCommittedResource3 res=00000257f1e73950 out=00000257f1e73950 format=39 flags=2 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401156 tid=424 Pattern type=1 queue=0 sync=0/10 access=80000000/80 layout=0/6 flags=100 placed=1
+9401328 tid=6184 CreateReservedResource2 native sparse resource dim=3 format=34 layout=6 legacy=192 flags=0 hr=00000000
+9401343 tid=424 Pattern type=1 queue=0 sync=0/200 access=80000000/800 layout=0/7 flags=100 placed=1
+9401343 tid=424 Pattern type=1 queue=0 sync=2010/200 access=80/400 layout=6/8 flags=100 placed=1
+9401343 tid=424 Pattern type=1 queue=0 sync=2010/200 access=80/800 layout=6/7 flags=100 placed=1
+9401343 tid=424 Pattern type=1 queue=0 sync=200/200 access=400/400 layout=8/8 flags=100 placed=1
+9401343 tid=424 Pattern type=1 queue=0 sync=200/2010 access=400/80 layout=8/6 flags=100 placed=1
+9401343 tid=424 Pattern type=1 queue=0 sync=200/2010 access=800/80 layout=7/6 flags=100 placed=1
+9401687 tid=424 Created #1530 CreateCommittedResource3 res=000002582abfcc30 out=000002582abfcc30 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401703 tid=424 Created #1535 CreateCommittedResource3 res=000002585582f070 out=000002585582f070 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401750 tid=424 Created #1543 CreateCommittedResource3 res=000002579e6058d0 out=000002579e6058d0 format=62 flags=5 samples=1 state=8 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401765 tid=424 Created #1544 CreateCommittedResource3 res=000002579e602cb0 out=000002579e602cb0 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=54 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=54 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=54 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=54 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=54 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=62 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=28 layout=6 legacy=192 flags=4 samples=1 hr=00000000
+9401796 tid=424 Created #1565 CreatePlacedResource2 res=0000025855d1b6e0 out=0000025855d1b6e0 format=34 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=34 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1566 CreatePlacedResource2 res=0000025855d1e300 out=0000025855d1e300 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1567 CreatePlacedResource2 res=0000025855d1a0d0 out=0000025855d1a0d0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1568 CreatePlacedResource2 res=0000025855d1f910 out=0000025855d1f910 format=10 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=10 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1569 CreatePlacedResource2 res=0000025855d1ccf0 out=0000025855d1ccf0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1570 CreatePlacedResource2 res=000002579b1b4150 out=000002579b1b4150 format=19 flags=2 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=19 layout=6 legacy=192 flags=2 samples=1 hr=00000000
+9401796 tid=424 Created #1571 CreatePlacedResource2 res=0000025855d25eb0 out=0000025855d25eb0 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1572 CreatePlacedResource2 res=0000025855d23290 out=0000025855d23290 format=10 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=10 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1573 CreatePlacedResource2 res=0000025855d248a0 out=0000025855d248a0 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1574 CreatePlacedResource2 res=0000025855d21c80 out=0000025855d21c80 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1575 CreatePlacedResource2 res=0000025855d2b6f0 out=0000025855d2b6f0 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1576 CreatePlacedResource2 res=0000025855d28ad0 out=0000025855d28ad0 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1577 CreatePlacedResource2 res=0000025855d274c0 out=0000025855d274c0 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1578 CreatePlacedResource2 res=0000025855d2cd00 out=0000025855d2cd00 format=61 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=61 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1579 CreatePlacedResource2 res=0000025855d2e310 out=0000025855d2e310 format=61 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=61 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1580 CreatePlacedResource2 res=0000025855d2a0e0 out=0000025855d2a0e0 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=28 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1581 CreatePlacedResource2 res=0000025855d2f920 out=0000025855d2f920 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=28 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1582 CreatePlacedResource2 res=000002571fc36d60 out=000002571fc36d60 format=26 flags=1 samples=4 state=4 heap=1 heap-flags=84 tracked=0 registered=0 marked=0
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=2 legacy=4 flags=1 samples=4 hr=00000000
+9401796 tid=424 Created #1583 CreatePlacedResource2 res=000002571fc34140 out=000002571fc34140 format=39 flags=2 samples=4 state=16 heap=1 heap-flags=84 tracked=0 registered=0 marked=0
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=39 layout=4 legacy=16 flags=2 samples=4 hr=00000000
+9401796 tid=424 Created #1584 CreatePlacedResource2 res=000002571fc38370 out=000002571fc38370 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1585 CreatePlacedResource2 res=000002571fc39980 out=000002571fc39980 format=41 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=41 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1586 CreatePlacedResource2 res=000002571fc35750 out=000002571fc35750 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1587 CreatePlacedResource2 res=000002571fc3dbb0 out=000002571fc3dbb0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1588 CreatePlacedResource2 res=000002571fc3c5a0 out=000002571fc3c5a0 format=50 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=50 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1589 CreatePlacedResource2 res=000002571fc3f1c0 out=000002571fc3f1c0 format=26 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1590 CreatePlacedResource2 res=000002571fc3af90 out=000002571fc3af90 format=61 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=61 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1591 CreatePlacedResource2 res=000002571fc407d0 out=000002571fc407d0 format=53 flags=2 samples=1 state=16 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=53 layout=4 legacy=16 flags=2 samples=1 hr=00000000
+9401796 tid=424 Created #1592 CreatePlacedResource2 res=000002571fc41de0 out=000002571fc41de0 format=42 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=42 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1593 CreatePlacedResource2 res=000002571fc45760 out=000002571fc45760 format=30 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=30 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1594 CreatePlacedResource2 res=000002571fc46d70 out=000002571fc46d70 format=24 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=24 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1595 CreatePlacedResource2 res=000002571fc48380 out=000002571fc48380 format=29 flags=1 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=29 layout=6 legacy=192 flags=1 samples=1 hr=00000000
+9401796 tid=424 Created #1596 CreatePlacedResource2 res=000002571fc44150 out=000002571fc44150 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=28 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1597 CreatePlacedResource2 res=000002571fc4dbc0 out=000002571fc4dbc0 format=42 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=42 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1598 CreatePlacedResource2 res=000002571fc4c5b0 out=000002571fc4c5b0 format=42 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=42 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1599 CreatePlacedResource2 res=000002571fc49990 out=000002571fc49990 format=42 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=42 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1600 CreatePlacedResource2 res=000002571fc4f1d0 out=000002571fc4f1d0 format=24 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=24 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1601 CreatePlacedResource2 res=000002571fc4afa0 out=000002571fc4afa0 format=30 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=30 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1602 CreatePlacedResource2 res=000002571fc507e0 out=000002571fc507e0 format=42 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=42 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1603 CreatePlacedResource2 res=000002571fc51df0 out=000002571fc51df0 format=26 flags=1 samples=4 state=4 heap=1 heap-flags=84 tracked=0 registered=0 marked=0
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=2 legacy=4 flags=1 samples=4 hr=00000000
+9401796 tid=424 Created #1604 CreatePlacedResource2 res=000002571fc55770 out=000002571fc55770 format=39 flags=2 samples=4 state=16 heap=1 heap-flags=84 tracked=0 registered=0 marked=0
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=39 layout=4 legacy=16 flags=2 samples=4 hr=00000000
+9401796 tid=424 Created #1605 CreatePlacedResource2 res=000002571fc58390 out=000002571fc58390 format=26 flags=1 samples=4 state=4 heap=1 heap-flags=84 tracked=0 registered=0 marked=0
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=26 layout=2 legacy=4 flags=1 samples=4 hr=00000000
+9401796 tid=424 Created #1606 CreatePlacedResource2 res=000002571fc56d80 out=000002571fc56d80 format=39 flags=2 samples=4 state=16 heap=1 heap-flags=84 tracked=0 registered=0 marked=0
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=39 layout=4 legacy=16 flags=2 samples=4 hr=00000000
+9401796 tid=424 Created #1607 CreatePlacedResource2 res=000002579b1bf9d0 out=000002579b1bf9d0 format=19 flags=2 samples=1 state=16 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=19 layout=4 legacy=16 flags=2 samples=1 hr=00000000
+9401796 tid=424 Created #1608 CreatePlacedResource2 res=000002571fc54160 out=000002571fc54160 format=29 flags=1 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=29 layout=6 legacy=192 flags=1 samples=1 hr=00000000
+9401796 tid=424 Created #1609 CreatePlacedResource2 res=000002571fc5dbd0 out=000002571fc5dbd0 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=28 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1610 CreatePlacedResource2 res=000002571fc599a0 out=000002571fc599a0 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=28 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1611 CreatePlacedResource2 res=000002579e52a360 out=000002579e52a360 format=36 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=36 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1612 CreatePlacedResource2 res=000002571fc5f1e0 out=000002571fc5f1e0 format=31 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=31 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1613 CreatePlacedResource2 res=000002571fc5afb0 out=000002571fc5afb0 format=62 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=62 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1614 CreatePlacedResource2 res=000002571fc607f0 out=000002571fc607f0 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=28 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1615 CreatePlacedResource2 res=000002571fc5c5c0 out=000002571fc5c5c0 format=31 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=31 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Created #1616 CreatePlacedResource2 res=000002571fc61e00 out=000002571fc61e00 format=28 flags=5 samples=1 state=192 heap=1 heap-flags=84 tracked=1 registered=1 marked=1
+9401796 tid=424 CreatePlacedResource2 native placed resource dim=3 format=28 layout=6 legacy=192 flags=5 samples=1 hr=00000000
+9401796 tid=424 Pattern type=1 queue=0 sync=1/20 access=80000000/20 layout=-1/4 flags=2101 placed=1
+9401796 tid=424 Pattern type=1 queue=0 sync=1/2010 access=80000000/80 layout=-1/6 flags=1101 placed=1
+9401796 tid=424 Pattern type=1 queue=0 sync=1/40 access=80000000/8 layout=-1/2 flags=1101 placed=0
+9401796 tid=424 Pattern type=1 queue=0 sync=1/20 access=80000000/20 layout=-1/4 flags=2101 placed=0
+9401796 tid=424 Pattern type=1 queue=0 sync=40/0 access=8/80000000 layout=2/-1 flags=1100 placed=0
+9401796 tid=424 Pattern type=1 queue=0 sync=20/0 access=20/80000000 layout=4/-1 flags=2100 placed=0
+9401796 tid=424 Barrier rejected group=0 entry=4: discard or texture flags have no verified equivalent
+9401796 tid=424 Rejected texture queue=0 format=26 resource-flags=1 sync=1/40 access=80000000/8 layout=-1/2 flags=1 range=4294967295,0,0,0,0,0
+9401796 tid=424 Untracked rejected res=000002571fc36d60 vtbl=00007ffacbaa7420 format=26 flags=1 samples=4 mips=1 array=1 marker-hr=887a0002 size=0 value=0 state-hr=887a0002 size=0 state=0 known=0 heap-hr=00000000 heap=1 heap-flags=84 device=0000025721f526b0 device-marked=1 device-vtbl=00007ffacbaad8f0
+9401796 tid=424   creation #1582 of 1616 api=CreatePlacedResource2 format=26 flags=1 samples=4 state=4 heap=1 heap-flags=84 tracked=0 registered=0
+9401796 tid=424 Untracked same-call res=000002571fc34140 vtbl=00007ffacbaa7420 format=39 flags=2 samples=4 mips=1 array=1 marker-hr=887a0002 size=0 value=0 state-hr=887a0002 size=0 state=0 known=0 heap-hr=00000000 heap=1 heap-flags=84 device=0000025721f526b0 device-marked=1 device-vtbl=00007ffacbaad8f0
+9401796 tid=424   creation #1583 of 1616 api=CreatePlacedResource2 format=39 flags=2 samples=4 state=16 heap=1 heap-flags=84 tracked=0 registered=0
+9401796 tid=424 Untracked same-call res=000002571fc51df0 vtbl=00007ffacbaa7420 format=26 flags=1 samples=4 mips=1 array=1 marker-hr=887a0002 size=0 value=0 state-hr=887a0002 size=0 state=0 known=0 heap-hr=00000000 heap=1 heap-flags=84 device=0000025721f526b0 device-marked=1 device-vtbl=00007ffacbaad8f0
+9401796 tid=424   creation #1603 of 1616 api=CreatePlacedResource2 format=26 flags=1 samples=4 state=4 heap=1 heap-flags=84 tracked=0 registered=0
+9401796 tid=424 Untracked same-call res=000002571fc55770 vtbl=00007ffacbaa7420 format=39 flags=2 samples=4 mips=1 array=1 marker-hr=887a0002 size=0 value=0 state-hr=887a0002 size=0 state=0 known=0 heap-hr=00000000 heap=1 heap-flags=84 device=0000025721f526b0 device-marked=1 device-vtbl=00007ffacbaad8f0
+9401796 tid=424   creation #1604 of 1616 api=CreatePlacedResource2 format=39 flags=2 samples=4 state=16 heap=1 heap-flags=84 tracked=0 registered=0
+9401796 tid=424 Untracked same-call res=000002571fc58390 vtbl=00007ffacbaa7420 format=26 flags=1 samples=4 mips=1 array=1 marker-hr=887a0002 size=0 value=0 state-hr=887a0002 size=0 state=0 known=0 heap-hr=00000000 heap=1 heap-flags=84 device=0000025721f526b0 device-marked=1 device-vtbl=00007ffacbaad8f0
+9401796 tid=424   creation #1605 of 1616 api=CreatePlacedResource2 format=26 flags=1 samples=4 state=4 heap=1 heap-flags=84 tracked=0 registered=0
+9401796 tid=424 Untracked same-call res=000002571fc56d80 vtbl=00007ffacbaa7420 format=39 flags=2 samples=4 mips=1 array=1 marker-hr=887a0002 size=0 value=0 state-hr=887a0002 size=0 state=0 known=0 heap-hr=00000000 heap=1 heap-flags=84 device=0000025721f526b0 device-marked=1 device-vtbl=00007ffacbaad8f0
+9401796 tid=424   creation #1606 of 1616 api=CreatePlacedResource2 format=39 flags=2 samples=4 state=16 heap=1 heap-flags=84 tracked=0 registered=0
+9401796 tid=424 Close rejected: command list contains an unsupported barrier
+9401796 tid=424 ExecuteCommandLists rejected: batch contains an untranslatable list at index=1
+9401796 tid=424 Signal rejected: unsupported queue submission
+9401796 tid=424 ExecuteCommandLists rejected: queue is poisoned
+9401796 tid=424 Signal rejected: unsupported queue submission
+9401796 tid=424 ExecuteCommandLists rejected: queue is poisoned
+9401796 tid=424 Signal rejected: unsupported queue submission
+9401796 tid=424 ExecuteCommandLists rejected: queue is poisoned
+9401796 tid=424 Signal rejected: unsupported queue submission
+9401796 tid=424 ExecuteCommandLists rejected: queue is poisoned
+9401796 tid=424 Signal rejected: unsupported queue submission
+9401796 tid=424 Pattern type=2 queue=0 sync=2010/1000 access=80/10 layout=1/0 flags=0 placed=0
+9401796 tid=424 Pattern type=2 queue=0 sync=2010/200 access=80/800 layout=1/0 flags=0 placed=0
+9401828 tid=424 Created #1617 CreateCommittedResource3 res=000002579eace360 out=000002579eace360 format=28 flags=1 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401843 tid=424 Created #1619 CreateCommittedResource3 res=000002579eacf970 out=000002579eacf970 format=49 flags=1 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401843 tid=424 Created #1620 CreateCommittedResource3 res=000002579eaccd50 out=000002579eaccd50 format=28 flags=1 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401843 tid=424 Created #1621 CreateCommittedResource3 res=000002579eacb740 out=000002579eacb740 format=49 flags=1 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401843 tid=424 Created #1622 CreateCommittedResource3 res=000002582ac07490 out=000002582ac07490 format=28 flags=1 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401843 tid=424 Created #1623 CreateCommittedResource3 res=000002579ead51b0 out=000002579ead51b0 format=61 flags=1 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401843 tid=424 Pattern type=2 queue=0 sync=200/2010 access=800/80 layout=1/0 flags=0 placed=0
+9401843 tid=424 Pattern type=1 queue=0 sync=40/1000 access=8/10 layout=2/3 flags=5100 placed=1
+9401843 tid=424 Pattern type=2 queue=0 sync=1000/1000 access=10/10 layout=1/0 flags=0 placed=0
+9401843 tid=424 Pattern type=2 queue=0 sync=1000/200 access=10/400 layout=1/0 flags=0 placed=0
+9401843 tid=424 Pattern type=2 queue=0 sync=1000/200 access=10/800 layout=1/0 flags=0 placed=0
+9401843 tid=424 Pattern type=2 queue=0 sync=200/1000 access=800/10 layout=1/0 flags=0 placed=0
+9401843 tid=424 Pattern type=1 queue=0 sync=1000/1000 access=10/10 layout=3/3 flags=5100 placed=1
+9401843 tid=22500 Pattern type=1 queue=0 sync=2010/40 access=80/8 layout=6/2 flags=1100 placed=1
+9401843 tid=22500 Pattern type=1 queue=0 sync=40/2010 access=8/80 layout=2/6 flags=1100 placed=1
+9401859 tid=424 Created #1632 CreateCommittedResource3 res=000002585ecd88d0 out=000002585ecd88d0 format=10 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401859 tid=424 Created #1633 CreateCommittedResource3 res=000002585ecd46a0 out=000002585ecd46a0 format=10 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401859 tid=424 Pattern type=1 queue=0 sync=2010/1000 access=80/10 layout=6/3 flags=4000 placed=1
+9401859 tid=424 Pattern type=1 queue=0 sync=1000/2010 access=10/80 layout=3/6 flags=4000 placed=1
+9401859 tid=424 Pattern type=1 queue=0 sync=2000/1000 access=80/10 layout=6/3 flags=4000 placed=1
+9401859 tid=424 Pattern type=1 queue=0 sync=1000/2000 access=10/80 layout=3/6 flags=4000 placed=1
+9401859 tid=424 Pattern type=2 queue=0 sync=2000/200 access=80/400 layout=1/0 flags=0 placed=0
+9401859 tid=424 Created #1634 CreateCommittedResource3 res=000002585ecde110 out=000002585ecde110 format=24 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401859 tid=424 Created #1635 CreateCommittedResource3 res=000002585ecdcb00 out=000002585ecdcb00 format=24 flags=5 samples=1 state=192 heap=1 heap-flags=0 tracked=1 registered=1 marked=1
+9401859 tid=424 Pattern type=2 queue=0 sync=200/2000 access=400/80 layout=1/0 flags=0 placed=0
+9401859 tid=424 Barrier rejected group=1 entry=0: discard or texture flags have no verified equivalent
+9401859 tid=424 Rejected texture queue=0 format=26 resource-flags=1 sync=1/40 access=80000000/8 layout=-1/2 flags=1 range=4294967295,0,0,0,0,0
+9401859 tid=424 Untracked rejected res=000002571fc36d60 vtbl=00007ffacbaa7420 format=26 flags=1 samples=4 mips=1 array=1 marker-hr=887a0002 size=0 value=0 state-hr=887a0002 size=0 state=0 known=0 heap-hr=00000000 heap=1 heap-flags=84 device=0000025721f526b0 device-marked=1 device-vtbl=00007ffacbaad8f0
+9401859 tid=424   creation #1582 of 1635 api=CreatePlacedResource2 format=26 flags=1 samples=4 state=4 heap=1 heap-flags=84 tracked=0 registered=0
+9401859 tid=424 Untracked same-call res=000002571fc34140 vtbl=00007ffacbaa7420 format=39 flags=2 samples=4 mips=1 array=1 marker-hr=887a0002 size=0 value=0 state-hr=887a0002 size=0 state=0 known=0 heap-hr=00000000 heap=1 heap-flags=84 device=0000025721f526b0 device-marked=1 device-vtbl=00007ffacbaad8f0
+9401859 tid=424   creation #1583 of 1635 api=CreatePlacedResource2 format=39 flags=2 samples=4 state=16 heap=1 heap-flags=84 tracked=0 registered=0
+9401859 tid=26380 Pattern type=1 queue=0 sync=2010/20 access=80/20 layout=6/4 flags=2100 placed=1
+9401875 tid=7152 Pattern type=2 queue=0 sync=800/1000 access=200/10 layout=1/0 flags=0 placed=0
+9401875 tid=7152 Pattern type=2 queue=0 sync=1000/800 access=10/200 layout=1/0 flags=0 placed=0
+9401875 tid=424 Pattern type=1 queue=0 sync=2010/1000 access=80/10 layout=6/3 flags=5000 placed=1
+9401875 tid=424 Pattern type=1 queue=0 sync=1000/2010 access=10/80 layout=3/6 flags=5000 placed=1
+9401875 tid=424 Pattern type=1 queue=0 sync=2010/200 access=80/800 layout=6/7 flags=5100 placed=1
+9401875 tid=424 Pattern type=1 queue=0 sync=2010/200 access=80/400 layout=6/8 flags=5100 placed=1
+9401875 tid=7152 Close rejected: command list contains an unsupported barrier
+9401875 tid=424 Pattern type=1 queue=0 sync=200/2010 access=800/80 layout=7/6 flags=5100 placed=1
+9401875 tid=424 Pattern type=1 queue=0 sync=200/2010 access=400/80 layout=8/6 flags=5100 placed=1
+9401875 tid=424 Pattern type=1 queue=0 sync=2010/40 access=80/8 layout=6/2 flags=1000 placed=1
+9401875 tid=424 Pattern type=1 queue=0 sync=40/2010 access=8/80 layout=2/6 flags=1000 placed=1
+9401875 tid=424 Pattern type=1 queue=0 sync=10/40 access=80/8 layout=6/2 flags=5100 placed=1
+9401875 tid=424 Barrier rejected group=0 entry=1: discard or texture flags have no verified equivalent
+9401875 tid=424 Rejected texture queue=0 format=26 resource-flags=1 sync=1/40 access=80000000/8 layout=-1/2 flags=1 range=4294967295,0,0,0,0,0
+9401875 tid=424 Untracked rejected res=000002571fc51df0 vtbl=00007ffacbaa7420 format=26 flags=1 samples=4 mips=1 array=1 marker-hr=887a0002 size=0 value=0 state-hr=887a0002 size=0 state=0 known=0 heap-hr=00000000 heap=1 heap-flags=84 device=0000025721f526b0 device-marked=1 device-vtbl=00007ffacbaad8f0
+9401875 tid=424   creation #1603 of 1635 api=CreatePlacedResource2 format=26 flags=1 samples=4 state=4 heap=1 heap-flags=84 tracked=0 registered=0
+9401875 tid=424 Untracked same-call res=000002571fc55770 vtbl=00007ffacbaa7420 format=39 flags=2 samples=4 mips=1 array=1 marker-hr=887a0002 size=0 value=0 state-hr=887a0002 size=0 state=0 known=0 heap-hr=00000000 heap=1 heap-flags=84 device=0000025721f526b0 device-marked=1 device-vtbl=00007ffacbaad8f0
+9401875 tid=424   creation #1604 of 1635 api=CreatePlacedResource2 format=39 flags=2 samples=4 state=16 heap=1 heap-flags=84 tracked=0 registered=0
+9401875 tid=424 Untracked same-call res=000002571fc58390 vtbl=00007ffacbaa7420 format=26 flags=1 samples=4 mips=1 array=1 marker-hr=887a0002 size=0 value=0 state-hr=887a0002 size=0 state=0 known=0 heap-hr=00000000 heap=1 heap-flags=84 device=0000025721f526b0 device-marked=1 device-vtbl=00007ffacbaad8f0
+9401875 tid=424   creation #1605 of 1635 api=CreatePlacedResource2 format=26 flags=1 samples=4 state=4 heap=1 heap-flags=84 tracked=0 registered=0
+9401875 tid=424 Untracked same-call res=000002571fc56d80 vtbl=00007ffacbaa7420 format=39 flags=2 samples=4 mips=1 array=1 marker-hr=887a0002 size=0 value=0 state-hr=887a0002 size=0 state=0 known=0 heap-hr=00000000 heap=1 heap-flags=84 device=0000025721f526b0 device-marked=1 device-vtbl=00007ffacbaad8f0
+9401875 tid=424   creation #1606 of 1635 api=CreatePlacedResource2 format=39 flags=2 samples=4 state=16 heap=1 heap-flags=84 tracked=0 registered=0
+9401875 tid=22500 Close rejected: command list contains an unsupported barrier
+9401937 tid=424 Pattern type=1 queue=0 sync=1/10 access=80000000/80 layout=-1/6 flags=4101 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=20/0 access=20/80000000 layout=4/-1 flags=2100 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=2010/0 access=80/80000000 layout=6/-1 flags=1100 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=1000/40 access=10/8 layout=3/2 flags=5100 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=2000/40 access=80/8 layout=6/2 flags=5100 placed=1
+9401937 tid=424 Pattern type=2 queue=0 sync=2000/1000 access=80/10 layout=1/0 flags=0 placed=0
+9401937 tid=424 Pattern type=1 queue=0 sync=10/1000 access=80/10 layout=6/3 flags=4100 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=1000/10 access=10/80 layout=3/6 flags=4100 placed=1
+9401937 tid=424 Pattern type=2 queue=0 sync=1000/2000 access=10/80 layout=1/0 flags=0 placed=0
+9401937 tid=424 Pattern type=1 queue=0 sync=1000/2000 access=10/80 layout=3/6 flags=5100 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=2010/40 access=80000000/8 layout=-1/2 flags=5101 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=1/2000 access=80000000/80 layout=-1/6 flags=5101 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=1/80 access=10/80 layout=3/6 flags=5100 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=1/80 access=80000000/10 layout=-1/3 flags=5101 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=80/80 access=80/10 layout=6/3 flags=5100 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=80/80 access=10/80 layout=3/6 flags=5100 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=40/2000 access=8/80 layout=2/6 flags=5100 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=2000/1000 access=80/10 layout=6/3 flags=5100 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=2000/0 access=80/80000000 layout=6/-1 flags=5100 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=2000/2010 access=80/80 layout=6/6 flags=5100 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=1/40 access=80000000/8 layout=-1/2 flags=5100 placed=1
+9401937 tid=424 Pattern type=1 queue=0 sync=10/0 access=80/80000000 layout=6/-1 flags=4100 placed=1
+9401953 tid=424 Pattern type=1 queue=0 sync=40/200 access=8/800 layout=2/7 flags=5100 placed=1
+9401953 tid=424 Pattern type=1 queue=0 sync=200/40 access=800/8 layout=7/2 flags=5100 placed=1
+9401953 tid=424 Pattern type=1 queue=0 sync=10/1000 access=80/10 layout=6/3 flags=5100 placed=1
+9401953 tid=424 Pattern type=1 queue=0 sync=1000/10 access=10/80 layout=3/6 flags=5100 placed=1
+9401953 tid=424 Pattern type=1 queue=0 sync=0/2000 access=80000000/80 layout=0/6 flags=100 placed=1

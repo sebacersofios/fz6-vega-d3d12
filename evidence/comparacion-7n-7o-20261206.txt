@@ -1,0 +1,16 @@
+﻿Bloques de 1 min (descartando los primeros 150 s). z = diferencia / error estándar combinado.
+métrica                       7n media±sd        7o media±sd       dif       z
+cpu_juego_pct                18,9±1,8           18,9±2,7          -0,1   -0,08
+cpu_nucleo_max_pct           49,1±3,9           49,2±12,6          0,1    0,04
+cpu_sistema_pct              19,3±2,6           20,4±3,8           1,0    0,80
+cpu_mhz_efectivos         1.530,1±120,2      1.593,7±308,6        63,6    0,77
+gpu_3d_juego_pct             96,3±4,3           95,4±3,0          -0,9   -0,51
+gpu_copia_juego_pct           1,2±1,0            1,4±1,0           0,2    0,59
+ram_juego_mb              8.719,1±269,5      8.551,5±244,7      -167,6   -1,52
+compartida_juego_mb       4.326,2±140,2      4.189,8±166,9      -136,4   -2,18
+vram_dedicada_juego_mb      402,8±26,2         417,5±8,1          14,7    1,55
+ram_libre_mb              5.947,7±106,2      6.315,2±96,3        367,5    8,44
+paginas_leidas_s             86,5±72,4          50,9±82,8        -35,6   -1,12
+temp_cpuz_c                  57,0±4,2           69,2±5,6          12,2    6,17
+7n: 71 muestras; núcleo >= 90 %: 1 (1,4 %); lectura de páginas >= 400/s: 7 (9,9 %); GPU 3D < 85 %: 2 (2,8 %); sin respuesta: 0
+7o: 174 muestras; núcleo >= 90 %: 7 (4,0 %); lectura de páginas >= 400/s: 11 (6,3 %); GPU 3D < 85 %: 16 (9,2 %); sin respuesta: 0

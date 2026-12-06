@@ -1,0 +1,4 @@
+﻿lineas=50000 hilos=1 total_ms=310.3 us_por_linea=6.21 peor_espera_ms=0.51
+lineas=50000 hilos=2 total_ms=315.3 us_por_linea=6.31 peor_espera_ms=9.40
+lineas=50000 hilos=1 total_ms=308.5 us_por_linea=6.17 peor_espera_ms=0.53
+lineas=50000 hilos=2 total_ms=319.6 us_por_linea=6.39 peor_espera_ms=9.95

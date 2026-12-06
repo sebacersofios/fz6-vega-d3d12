@@ -1,0 +1,25 @@
+﻿{
+  "nombre": "Parche Fz6 Vega para Forza Horizon 6 en Radeon Vega",
+  "carpetaJuego": "C:\\XboxGames\\Forza Horizon 6\\Content",
+  "revisionPredeterminada": "7n",
+  "revisiones": {
+    "7n": {
+      "sha256": "3083704A33DEF84D98AD92899777C39732AB3CFCFFE6CE11EC699AA8CC26A227",
+      "estado": "validada",
+      "diagnosticoSeleccionable": false,
+      "descripcion": "Recomendada para uso diario (intento 19 y sesión del 6-dic sin errores). Registro detallado siempre activo. Carga con Smart App Control activo."
+    },
+    "7o": {
+      "sha256": "DF12B86DA1811D3FB1229D6296CF4A4E4F8D2252B61C0C10E25A3D0A20CDDED7",
+      "estado": "validada en bancos y en el juego (22 min sin errores el 6-dic); Smart App Control activo la bloquea",
+      "diagnosticoSeleccionable": true,
+      "descripcion": "Variante optimizada del registro: igual traducción que la 7n, registro reducido y modo detallado opcional. Sin mejora de rendimiento concluyente frente a la 7n. Requiere Smart App Control desactivado."
+    }
+  },
+  "juegoValidado": {
+    "version": "3.498.592.0",
+    "exeBytes": 184323584,
+    "agilityVersion": "1.619.2.0.20260415.2",
+    "agilitySha256": "90770BC8028EBB9F78051F903343B0AABC12FE7A2B886E007278B5312BA6F101"
+  }
+}

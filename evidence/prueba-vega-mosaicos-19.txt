@@ -1,0 +1,4 @@
+2026-12-06T11:18:20.2814120-03:00  Agregada d3d12.dll. Destino antes ausente. SHA-256 3083704A33DEF84D98AD92899777C39732AB3CFCFFE6CE11EC699AA8CC26A227. Smart App Control: 1.
+2026-12-06T11:29:48.5938636-03:00  Prueba vigilada manualmente: el helper se detuvo cuando el usuario interrumpió la sesión. Mundo cargado, conducción en tiempo real (GT-R, hasta 99 km/h), 0 rechazos. Salida del juego desde el menú.
+2026-12-06T11:29:48.6096229-03:00  Reversión manual verificada: d3d12.dll eliminada de Content. Smart App Control: 1.
+2026-12-06T11:29:48.6268881-03:00  Registro de Direct3D archivado: <workspace>\outputs\d3d12-vega-mosaicos-19.log

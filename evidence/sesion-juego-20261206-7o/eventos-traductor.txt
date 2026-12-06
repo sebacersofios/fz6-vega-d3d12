@@ -1,0 +1,4 @@
+﻿2026-12-06 14:51:56  Segmento 1: forzahorizon6 PID 4480 detectado; registro del proxy %TEMP%\fz6-vega-4480.log
+2026-12-06 15:13:37  Segmento 1: el juego se cerró (código ).
+2026-12-06 15:13:37  Segmento 2: forzahorizon6 PID 4480 detectado; registro del proxy %TEMP%\fz6-vega-4480.log
+2026-12-06 15:13:42  Segmento 2: el juego se cerró (código ).

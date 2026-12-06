@@ -1,0 +1,5 @@
+﻿Monitoreo: 2026-12-06 14:18:29 a 2026-12-06 15:14:42
+Segmentos (inicios del juego): 2; PID: 4480, 4480
+Muestras: 196 cada 5 s
+Líneas nuevas del registro del proxy: 240; rechazos: 0; avisos: 0
+Eventos de Windows relevantes: 0 (ver eventos-windows.txt)
