@@ -37,17 +37,22 @@ Capítulo de rendimiento del informe técnico. Datos del 6-dic-2026, Forza Horiz
 - Los tirones no se pudieron cuantificar: el muestreo de 5 s no los ve.
 - Las diferencias de temperatura y RAM libre se explican por las condiciones (batería llena, duración, estado del sistema), no por la revisión.
 
+**Evaluación del usuario:** jugó las dos revisiones y no percibió una diferencia significativa de
+fluidez.
+
 **Conclusión:** el registro detallado no limita el rendimiento en esta configuración. La 7n, que
 carga con Smart App Control activo, rinde igual que la 7o en todo lo medible.
+- **Revisión recomendada:** la 7n.
+- **7o:** se conserva como variante con registro optimizado, sin mejoras de rendimiento concluyentes.
+
+## Limitaciones de la medición
+
+- **FPS y tiempos por cuadro:** no se midieron directamente. Solo hubo observación en Xbox Game Bar, sin registro, y no se usó ninguna herramienta de captura de cuadros.
+- **Muestras:** una sola partida por revisión, con duración, estado de la batería y recorrido distintos.
+- Para medir tirones de streaming con precisión harían falta varias partidas alternadas (`package/COMPARACION-7n-7o.md`) con un registro de tiempos por cuadro.
 
 ## Evidencia
 
 - `evidence/sesion-juego-20261206/` (7n) y `evidence/sesion-juego-20261206-7o/` (7o): muestras, resúmenes, registros del traductor, eventos y `ANALISIS.md`.
 - `evidence/comparacion-7n-7o-20261206.txt`.
 - `docs/es/INVESTIGACION-SAC.md`.
-
-## Pendiente para el informe
-
-- FPS promedio y mínimos de Game Bar, y la impresión de fluidez del usuario en cada revisión.
-- Ajustes gráficos y resolución usados.
-- Opcional: varias partidas alternadas (`package/COMPARACION-7n-7o.md`) y un registro de tiempos por cuadro para medir tirones.

@@ -6,6 +6,23 @@ Actualizado el 6 de diciembre de 2026 (Argentina) por Claude Code, que continúa
 
 **Informe técnico de la investigación sobre colas y streaming:** `INFORME-intento16-colas.md` (en la raíz y en `docs/` del repositorio).
 
+## Publicación en GitHub (6-dic-2026): etapa de desarrollo y validación cerrada
+
+- **Decisión final del usuario:**
+  - la **7n queda predeterminada y recomendada**: está instalada y Smart App Control se reactiva;
+  - la 7o queda como variante con registro optimizado, sin mejoras de rendimiento concluyentes; el usuario no percibió diferencia de fluidez;
+  - no se optimiza más el traductor ni se hacen cambios funcionales.
+- **Repositorio público:** https://github.com/sebacersofios/fz6-vega-d3d12, licencia MIT, autor `sebacersofios` con correo noreply de GitHub.
+  - Historial nuevo de dos commits, con las etiquetas `rev-7n` (`proxy.cpp` de la 7n) y `rev-7o`.
+  - Árbol local en `publicacion/fz6-vega-d3d12/`. Lo arma el script de la sesión `armar-publicacion.ps1`, que copia, anonimiza y agrega `README.md`, `LICENSE` y `NOTICE.md` desde `work/fz6-proxy-vega/publicacion/`. Ese script borra el destino, así que para actualizar hay que armar en una carpeta aparte y sincronizar excluyendo `.git`.
+- **Auditoría de licencias:**
+  - `IMXNOOBX/fz6-proxy` y su origen `Megadroidgames/...` **no tienen licencia**, así que no se publica ningún archivo suyo (`src/`, `caps/`, `tests/`, READMEs, workflows).
+  - `src/proxy/proxy.def` se reemplazó por `vega/d3d12.def`, regenerada desde la tabla de exportaciones del `d3d12.dll` de Windows. La tabla compilada es idéntica a la de la 7n; `build-vega.ps1` ya la usa.
+  - `forwarders.S` es una implementación GNU distinta; solo coinciden los identificadores de la API.
+  - Las DLL enlazan estáticamente winpthreads (MIT/BSD), el runtime de mingw-w64 y libgcc/libstdc++ (excepción de runtime de GCC); sus licencias van en `package/THIRD-PARTY-LICENSES/`.
+- **Anonimización:** rutas locales, usuario, nombre del equipo y correos reemplazados (`<workspace>`, `%USERPROFILE%`, `<host>`…). No se publicaron capturas del juego ni archivos del juego. Se escanearon las dos revisiones del historial: 0 coincidencias de datos personales o credenciales.
+- **Scripts de prueba:** `scripts/test-*.ps1` ahora usan rutas relativas al repositorio (`bld/`, `out/`). Hay un lanzador nuevo, `scripts/run-bench.ps1`.
+
 ## Sesión de juego del 6-dic con la 7o y comparación con la 7n
 
 Decisión del usuario: probar la **7o como revisión de uso diario**.

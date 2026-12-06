@@ -18,7 +18,7 @@ Todo funciona sin Claude ni Codex: basta con hacer doble clic en los archivos `.
 | `IniciarForza.cmd` | Comprueba y, si todo está en orden, abre Forza (igual que desde la app Xbox). |
 | `Diagnostico.cmd` | Activa o desactiva el registro detallado (solo revisión 7o). |
 | `MedirRendimiento.cmd` | Registra CPU, RAM, GPU y estabilidad mientras jugás (ver `PROCEDIMIENTO-MEDICION.md`). |
-| `MonitorPasivo.cmd` | Monitoreo pasivo más completo (también temperaturas, memoria compartida y errores del traductor); guarda la evidencia en `DocumentosFz6Vegasesiones`. |
+| `MonitorPasivo.cmd` | Monitoreo pasivo más completo (también temperaturas, memoria compartida y errores del traductor); guarda la evidencia en `Documentos\Fz6Vega\sesiones`. |
 | `COMPARACION-7n-7o.md` | Procedimiento para medir el costo del registro detallado. |
 | `dll\7n\`, `dll\7o\` | Las dos revisiones de la DLL. `SHA256SUMS.txt` tiene sus huellas. |
 | `scripts\` | Los scripts de PowerShell que ejecutan los `.cmd`. |
@@ -29,18 +29,18 @@ cambian la directiva de ejecución del sistema. No necesitan permisos de adminis
 
 ## Revisiones
 
-- **7o (predeterminada, en evaluación):** la misma traducción que la 7n, con el registro reducido
+- **7n (predeterminada y recomendada):** primera versión funcional (intento 19, y 10 minutos sin
+  errores el 6-dic). **Carga con Smart App Control activo.** Escribe un registro detallado de unas
+  6000 líneas por minuto (≈ 42 MB por hora); según las mediciones, no afecta el rendimiento.
+- **7o (variante con registro optimizado):** la misma traducción que la 7n, con el registro reducido
   a unas pocas líneas (arranque, advertencias y rechazos) y un modo de diagnóstico detallado
   opcional. Jugó 22 minutos sin errores el 6-dic.
   - Frente a la 7n, reduce un 99,9 % las escrituras del registro.
-  - No cambió de forma medible el uso de CPU ni de GPU (ver `docs/es/INFORME-RENDIMIENTO.md` en el repositorio).
+  - **No mostró mejoras de rendimiento concluyentes:** el uso de CPU y GPU no cambió de forma medible, y no se percibió diferencia de fluidez (ver `docs/es/INFORME-RENDIMIENTO.md` en el repositorio). Los FPS y los tiempos por cuadro no se midieron directamente.
   - **Smart App Control la bloquea**: solo funciona con SAC desactivado (ver la rutina más abajo).
-- **7n (respaldo de referencia):** primera versión funcional (intento 19, y 10 minutos sin errores
-  el 6-dic). Escribe un registro detallado de unas 6000 líneas por minuto (≈ 42 MB por hora).
-  **Carga con Smart App Control activo.**
 
 La revisión que instala `Instalar.cmd` sin parámetros es la de `revisionPredeterminada` en
-`paquete.json` (hoy, la 7o). Para elegir otra:
+`paquete.json` (la 7n). Para elegir otra:
 
 ```
 Instalar.cmd -Revision 7o
@@ -89,7 +89,7 @@ cuál de los dos casos ocurrió.
 
 Cada partida con el parche escribe `%TEMP%\fz6-vega-<PID>.log`.
 
-- **Normal (7o, predeterminado):** pocas líneas: arranque, adaptador, advertencias y barreras
+- **Normal (solo 7o):** pocas líneas: arranque, adaptador, advertencias y barreras
   rechazadas.
 - **Detallado:** traza cada creación de recurso y cada patrón de barreras nuevo; sirve para
   investigar un fallo, pero es más lento. Se activa con `Diagnostico.cmd -Activar`, con
@@ -99,10 +99,10 @@ Cada partida con el parche escribe `%TEMP%\fz6-vega-<PID>.log`.
 
 `Comprobar.cmd -LimpiarRegistros -Dias 14` borra los registros con más de 14 días.
 
-## Rutina con la 7o y Smart App Control
+## Rutina con la 7o y Smart App Control (opcional)
 
-La DLL de la 7o no tiene firma, y Smart App Control la bloquea (ver `docs/es/INVESTIGACION-SAC.md`).
-Con la 7o instalada:
+Para el uso diario se recomienda la 7n, que no requiere nada de esto. La DLL de la 7o no tiene
+firma, y Smart App Control la bloquea (ver `docs/es/INVESTIGACION-SAC.md`). Si igual querés usarla:
 
 1. **Antes de jugar:** desactivá Smart App Control a mano en Seguridad de Windows →
    Control de aplicaciones y navegador. Si querés, ejecutá `Comprobar.cmd`: la prueba de carga
@@ -145,4 +145,4 @@ Seguridad de Windows.
 - `%TEMP%\fz6-vega-<PID>.log` (registro de cada partida)
 - `Documentos\Fz6Vega\mediciones\` (solo si usás `MedirRendimiento.cmd`)
 
-El parche es para uso local y no se publica.
+Código fuente, documentación y evidencia: https://github.com/sebacersofios/fz6-vega-d3d12
