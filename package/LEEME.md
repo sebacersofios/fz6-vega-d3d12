@@ -6,11 +6,15 @@ ofrece; sin el parche el juego se cierra al iniciar con el error **FHE11**. El p
 que la Vega sí entiende. No modifica el ejecutable del juego, el antitrampas, Defender, el firewall
 ni ninguna otra protección de Windows: solo copia, verifica y quita esa DLL.
 
+> **Antes de nada: hay que ampliar la RAM. Con los 8 GB de fábrica no tiene soporte.** En estas
+> notebooks la RAM también es la memoria de video de la Vega. Funcionó con 24 GB (ver Requisitos).
+
 Todo funciona sin Claude ni Codex: basta con hacer doble clic en los archivos `.cmd`.
 
 ## Requisitos y alcance probado
 
-- **Memoria (en una APU, la RAM también es la memoria de video):** funcionó en una notebook ampliada
+- **Hay que ampliar la RAM: con los 8 GB de fábrica no tiene soporte.** En una APU, la RAM también es
+  la memoria de video de la Vega. Funcionó en una notebook ampliada
   a **24 GB de RAM** (8 + 16), y no con los 8 GB con los que suelen venir estos equipos.
   - La Vega tiene solo 512 MB de memoria dedicada. Windows le deja usar hasta la mitad de la RAM
     como memoria de video compartida: 11,9 GB en este equipo, según dxdiag.

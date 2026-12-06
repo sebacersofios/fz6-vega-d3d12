@@ -4,6 +4,9 @@
 
 > **Status: experimental, validated on one machine.** It was developed with the assistance of AI coding agents (OpenAI Codex and Anthropic Claude Code) under the direction and testing of the repository owner. It is not affiliated with, endorsed by or supported by Microsoft, Xbox Game Studios, Playground Games or AMD. Use it at your own risk.
 
+> [!IMPORTANT]
+> **You must upgrade the RAM. This is not supported on the stock 8 GB configuration.** On a Ryzen APU, system RAM is also the GPU's video memory. This was only made to work on a notebook upgraded to **24 GB**. See [Install and uninstall](#install-and-uninstall).
+
 ## Contents
 
 - [Why](#why)
@@ -153,7 +156,7 @@ Source code:
 
 Requirements:
 
-- **System memory, which on an APU is also video memory:** it worked on a notebook upgraded to **24 GB of RAM** (8 + 16 GB). These laptops usually ship with 8 GB. The Vega has only 512 MB of dedicated memory. Windows lets it use up to half of system RAM as shared video memory, which dxdiag reports as 11.9 GB here. During play the game used about 4.3 GB of that shared memory and about 8.7 GB of RAM. With 8 GB of RAM the GPU would get only about 4 GB of shared memory, less than the game used here. **Whether it works on a stock 8 GB machine is unknown, because it was not tested.** 16 GB was not tested either.
+- **A RAM upgrade is required. The stock 8 GB configuration is not supported.** On an APU, system RAM is also video memory. It worked on a notebook upgraded to **24 GB of RAM** (8 + 16 GB). These laptops usually ship with 8 GB. The Vega has only 512 MB of dedicated memory. Windows lets it use up to half of system RAM as shared video memory, which dxdiag reports as 11.9 GB here. During play the game used about 4.3 GB of that shared memory and about 8.7 GB of RAM. With 8 GB of RAM the GPU would get only about 4 GB of shared memory, less than the game used here. **Whether it works on a stock 8 GB machine is unknown, because it was not tested.** 16 GB was not tested either.
 - Forza Horizon 6 installed from the Microsoft Store or the Xbox app in `C:\XboxGames\Forza Horizon 6\Content`. Change `carpetaJuego` in `package/paquete.json` if yours is elsewhere.
 - Windows PowerShell 5.1, which is included with Windows. Administrator rights are not required.
 
@@ -228,7 +231,7 @@ The GPU bench scenarios:
 ## Known limitations
 
 - **Tested scope:** validated only on a Radeon Vega 8 (Ryzen 7 5800U) with Forza Horizon 6 3.498.592.0 and Agility SDK 1.619.2. Other Vega or GCN GPUs, other drivers and other game versions are untested.
-- **Memory:** only tested with 24 GB of RAM, which gives the Vega 11.9 GB of shared video memory. The game used 4.3 GB of it. A stock 8 GB machine gives the GPU about 4 GB, and nobody knows whether the game runs there. 16 GB was not tested either.
+- **Memory (RAM upgrade required, stock 8 GB not supported):** only tested with 24 GB of RAM, which gives the Vega 11.9 GB of shared video memory. The game used 4.3 GB of it. A stock 8 GB machine gives the GPU about 4 GB, and nobody knows whether the game runs there. 16 GB was not tested either.
 - **Unimplemented translations:** the following are rejected on purpose, with a log entry:
   - split barriers (`BEGIN_ONLY` / `END_ONLY`);
   - streaming textures with UAV or RT usage;
