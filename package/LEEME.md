@@ -10,10 +10,13 @@ Todo funciona sin Claude ni Codex: basta con hacer doble clic en los archivos `.
 
 ## Requisitos y alcance probado
 
-- **Memoria: funcionó porque la notebook de prueba tiene 24 GB de RAM** (8 + 16), y no los 8 GB con
-  los que suelen venir estos equipos. Durante la partida el juego usó unos 8,7 GB de RAM y unos
-  4,3 GB de memoria de video compartida, que en una APU también sale de la RAM: en total, unos 13 GB.
-  **Con 8 GB no es esperable que funcione.** Con 16 GB no se probó.
+- **Memoria (en una APU, la RAM también es la memoria de video):** funcionó en una notebook ampliada
+  a **24 GB de RAM** (8 + 16), y no con los 8 GB con los que suelen venir estos equipos.
+  - La Vega tiene solo 512 MB de memoria dedicada. Windows le deja usar hasta la mitad de la RAM
+    como memoria de video compartida: 11,9 GB en este equipo, según dxdiag.
+  - Durante la partida, el juego usó unos 4,3 GB de esa memoria compartida y unos 8,7 GB de RAM.
+  - Con 8 GB de RAM la GPU tendría unos 4 GB compartidos, menos de lo que usó acá.
+  - **No sabemos si funciona en un equipo de fábrica con 8 GB: no se probó.** Con 16 GB tampoco.
 - Solo se probó en una Radeon Vega 8 (Ryzen 7 5800U, controlador AMD 31.0.21927.6001) con Forza
   Horizon 6 3.498.592.0, instalado desde la Store en `C:\XboxGames\Forza Horizon 6\Content`. Otras
   GPU, controladores o versiones del juego no están probados.
