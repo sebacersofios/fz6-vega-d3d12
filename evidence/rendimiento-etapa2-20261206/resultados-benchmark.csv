@@ -1,0 +1,31 @@
+corrida,inicio_carrera,fps_logrado,sim_cpu_prom,sim_cpu_1,sim_cpu_01,proc_cpu_prom,proc_cpu_1,proc_cpu_01,gpu_prom,gpu_1,gpu_01,intermitencias,pct_limitado_gpu,latencia_ms,resolucion_render,nota
+A-C3base-W,,19,56.6,39.6,32.2,35.4,24.2,19.9,20.2,15.7,14.3,1,99.9,154.7,1366x768,precalentamiento tras abrir el juego
+A-C3base-R1,,20,58.3,43.5,36.3,36.6,27.8,22.9,20.5,16.6,16.1,0,100.0,152.7,1366x768,
+A-C3base-R2,,20,58.3,42.3,33.9,36.7,28.3,23.5,20.5,16.5,15.8,0,100.0,153.1,1366x768,
+B-C3sinBoost-R1,,20,58.0,42.9,32.3,36.4,27.4,20.5,20.5,16.3,14.3,1,99.9,152.8,1366x768,PROCTHROTTLEMAX 99 %
+B2-C3cpu1200-R1,,19,55.8,41.0,34.1,35.1,27.0,23.9,19.7,15.9,13.8,0,99.9,158.4,1366x768,PROCFREQMAX 1200 MHz + PROCTHROTTLEMAX 99 %
+C1-CAS-UltraQ-R1,,22,60.5,44.3,39.1,37.7,28.6,25.4,22.6,18.3,17.2,0,100.0,137.8,CAS Calidad Ultra (salida 1366x768; escala interna no informada),TAA activo
+C2-CAS-Calidad-R1,,23,60.3,44.0,34.8,37.3,27.6,25.1,23.8,19.0,17.6,0,100.0,130.7,CAS Calidad (salida 1366x768; escala interna no informada),TAA activo
+C3-CAS-Balanceado-R1,,24,61.7,45.5,36.6,38.0,28.6,26.0,24.9,19.8,16.2,1,99.9,125.2,CAS Balanceado (salida 1366x768; escala interna no informada),TAA activo
+C3-CAS-Balanceado-R2,,24,60.9,45.2,33.8,37.6,28.2,26.5,24.9,18.9,15.3,4,99.9,125.2,CAS Balanceado (salida 1366x768; escala interna no informada),TAA activo
+C4-CAS-Rendimiento-R1,,25,61.4,43.0,34.9,37.8,28.1,25.7,26.0,19.9,18.9,0,99.7,119.6,CAS Rendimiento (salida 1366x768; escala interna no informada),TAA activo
+D1-1280x720-R1,,17,55.9,39.7,34.9,36.3,27.8,25.9,17.8,14.1,12.4,0,100.0,175.7,1280x720,CAS desactivado; modo de pantalla 1280x720 a 60 Hz (no nativo)
+D1-1280x720-R2,,17,54.6,37.8,32.1,35.4,27.1,23.0,17.9,14.5,13.1,0,100.0,175.3,1280x720,CAS desactivado; modo de pantalla 1280x720 a 60 Hz (no nativo)
+D2-1024x768-R1,,20,58.0,40.4,34.2,36.2,25.8,23.3,20.5,16.2,15.4,0,100.0,151.6,1024x768,CAS desactivado; 4:3 con barras laterales (1:1 sin escalado; campo de vision horizontal menor)
+E1-FSR-Calidad-R1,,18,56.0,38.9,32.8,35.5,26.6,24.0,18.3,15.1,13.3,0,100.0,173.6,912x512 (FSR 3.1.5 Calidad; salida 1366x768),TAA desactivado por FSR
+E2-FSR-AA-nativo-R1,,14,51.5,39.0,35.0,34.4,26.2,24.7,14.1,12.0,11.3,0,100.0,223.3,1366x768 (FSR 3.1.5 AA nativo),TAA desactivado; sin escalado
+E3-sinAA-nativo-R1,,17,54.6,39.2,35.0,35.4,26.2,24.1,18.0,15.0,13.0,1,100.0,173.1,1366x768,sin antialiasing (TAA/FSR AA/XeSS AA desactivados)
+F1-C3base-control-R1,,17,56.2,39.4,35.7,36.2,27.9,23.6,17.6,15.1,13.6,0,99.9,177.5,1366x768,control A-B-A tras cambios de resolucion en caliente (misma config que A-C3base)
+G0-C3base-reinicio-W,,19,55.2,36.7,32.0,35.1,25.4,22.4,19.1,12.0,8.0,5,100.0,163.5,1366x768,precalentamiento tras reabrir el juego; el juego la marca 'Prueba incorrecta'; PresentMon continuo activo
+G1-C3base-reinicio-R1,,18,54.4,37.7,33.1,34.8,26.2,20.8,18.9,13.6,12.4,1,99.9,165.6,1366x768,juego reabierto; 'Prueba incorrecta'; PresentMon continuo activo
+H1-MuyBajo-R1,,22,61.3,43.1,34.0,44.3,33.0,28.5,22.6,17.4,15.8,1,100.0,138.7,1366x768,preajuste Muy bajo (sin sombras SSR niebla ni efectos de lente; geometria y particulas Muy bajo); PresentMon activo; juego reabierto
+H2-MuyBajo-trasCambioRes-R1,,24,62.3,45.0,36.9,44.7,31.2,28.9,25.2,20.5,19.0,0,100.0,124.5,1366x768,Muy bajo tras 1366->1280->1366 en caliente; PresentMon activo
+H2-MuyBajo-trasCambioRes-R2,,24,63.0,46.8,37.1,45.0,33.7,30.7,25.2,20.2,16.9,0,100.0,124.3,1366x768,repeticion sin tocar nada; PresentMon activo
+H3-MuyBajo-trasCambioRes2-R1,,24,61.3,43.6,33.2,43.9,32.4,28.3,24.7,20.3,17.3,0,100.0,126.6,1366x768,Muy bajo tras segundo ciclo 1366->1280->1366; PresentMon activo
+I0-C3-sesion3-W,,17,50.7,35.5,30.0,32.8,25.5,23.2,17.8,11.1,6.3,15,99.9,176.3,1366x768,primera corrida tras reabrir; sin PresentMon; ventana sin marca precisa
+I1-C3-sesion3-R1,,19,55.7,36.7,32.1,35.6,25.1,23.3,19.2,14.9,13.1,0,100.0,162.7,1366x768,sesion 3 sin PresentMon; antes del ciclo de resolucion
+I2-C3-sesion3-trasCambioRes-R1,,18,54.8,38.9,32.2,34.9,25.2,22.2,19.0,14.8,13.8,1,100.0,164.8,1366x768,C3 tras ciclo 1366->1280->1366; sin PresentMon; sin efecto
+J1-P1-R1,,19,56.2,37.4,30.5,36.3,26.0,21.8,20.0,15.4,12.8,3,99.9,155.5,1366x768,P1 = C3 + sombreado Baja + particulas Muy bajo + sin niebla volumetrica + sin efectos de lente
+J2-P2-R1,,21,57.7,41.2,33.7,41.2,29.0,24.2,22.1,17.2,15.5,0,100.0,141.2,1366x768,P2 = P1 + geometria Muy bajo + reflejos del auto Muy bajo + SSR desactivado (sombras Baja conservadas)
+J3-P2-CASCalidad-R1,,27,63.1,44.3,36.6,43.5,31.2,28.9,28.0,20.5,17.6,3,99.8,111.5,CAS Calidad (salida 1366x768),P2 + CAS Calidad; TAA activo
+J4-P2-CASUltraQ-R1,,25,60.6,43.0,36.5,42.4,30.7,29.0,25.5,16.4,13.9,3,100.0,122.6,CAS Calidad Ultra (salida 1366x768),P2 + CAS Calidad Ultra; 'Prueba incorrecta' por perdida de foco

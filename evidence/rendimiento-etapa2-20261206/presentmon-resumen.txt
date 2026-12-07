@@ -1,0 +1,8 @@
+Filas: 40831  desde 12/06/2026 21:38:09 hasta 12/06/2026 22:02:13
+Modos totales: Composed: Flip=25; Hardware Composed: Independent Flip=901; Hardware: Independent Flip=39905
+G0-C3base-reinicio-W           n= 1085 FPS= 18,7 ft_p50= 52,4 p99= 75,6 p99.9= 123,7 sd= 6,5 GPUTime= 53,0 GPUBusy= 48,7 sync=0 tear=1 Hardware: Independent Flip=1085
+G1-C3base-reinicio-R1          n= 1077 FPS= 18,3 ft_p50= 54,1 p99= 74,9 p99.9= 108,2 sd= 6,1 GPUTime= 54,2 GPUBusy= 50,3 sync=0 tear=1 Hardware: Independent Flip=1077
+H1-MuyBajo-R1                  n= 1259 FPS= 21,7 ft_p50= 45,3 p99= 60,0 p99.9=  65,7 sd= 4,2 GPUTime= 45,5 GPUBusy= 42,4 sync=0 tear=1 Hardware: Independent Flip=1259
+H2-MuyBajo-trasCambioRes-R1    n= 1407 FPS= 24,2 ft_p50= 40,9 p99= 51,3 p99.9=  56,1 sd= 3,5 GPUTime= 40,8 GPUBusy= 38,0 sync=0 tear=1 Hardware: Independent Flip=1407
+H2-MuyBajo-trasCambioRes-R2    n= 1404 FPS= 24,2 ft_p50= 40,8 p99= 53,6 p99.9=  64,8 sd= 3,9 GPUTime= 40,9 GPUBusy= 38,1 sync=0 tear=1 Hardware: Independent Flip=1404
+H3-MuyBajo-trasCambioRes2-R1   n= 1382 FPS= 23,8 ft_p50= 41,6 p99= 51,6 p99.9=  59,5 sd= 3,5 GPUTime= 41,5 GPUBusy= 38,7 sync=0 tear=1 Hardware: Independent Flip=1382

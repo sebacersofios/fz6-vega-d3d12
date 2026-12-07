@@ -14,6 +14,7 @@
 - [Methodology](#methodology)
 - [The 259 recorded barrier patterns](#the-259-recorded-barrier-patterns)
 - [Results](#results)
+  - [Recommended graphics settings](#recommended-graphics-settings-and-frame-rate-measurements)
 - [Revisions 7n and 7o](#revisions-7n-and-7o)
 - [Install and uninstall](#install-and-uninstall)
 - [Building](#building)
@@ -132,6 +133,31 @@ Findings:
 
 Full data: `evidence/` (samples, summaries, proxy logs, events) and `docs/es/INFORME-RENDIMIENTO.md`.
 
+### Recommended graphics settings and frame-rate measurements
+
+A second stage measured frame rate directly on the same machine, with revision 7n. It used:
+
+- the game's built-in 60 s benchmark;
+- AMD ADL sensors every 250 ms;
+- PresentMon 2.6.1.
+
+| Settings (1366×768 native, TAA, VSync off) | GPU FPS (avg / 1 % low) | Latency |
+|---|---|---|
+| Starting point: "Low" preset | 19.2 / 14.9 | 163 ms |
+| "P2": Low preset with very low geometry and car reflections, no SSR, no volumetric fog, no lens effects, low shading, very low particles (**shadows kept**) | 22.1 / 17.2 | 141 ms |
+| **P2 + CAS "Quality" (recommended)** | **28.0 / 20.5** | **112 ms** |
+
+Findings:
+
+- The cost per frame is mostly fixed: about 35 ms plus about 13 ms per megapixel. Lowering the resolution alone does not reach 30 FPS.
+- FSR 3.1.5 costs 12–22 ms more per frame than CAS or TAA on this GPU, so it is not recommended.
+- The APU stays at about 14 W, and the GPU at 1.25–1.3 GHz. Disabling CPU boost or capping the CPU gives the GPU no extra power.
+- Results vary by about ±8 % between game sessions for a cause that was not identified. Only compare settings within one session.
+
+Each configuration was measured in a single run, on one machine.
+
+The full guide is in Spanish: [`docs/es/GUIA-CONFIGURACION-VEGA8.md`](docs/es/GUIA-CONFIGURACION-VEGA8.md). It covers settings, all results, method and limitations. The data is in `evidence/rendimiento-etapa2-20261206/` and the tools are in `tools/`.
+
 ## Revisions 7n and 7o
 
 | | **7n (recommended)** | 7o (logging variant) |
@@ -243,14 +269,14 @@ The GPU bench scenarios:
 - **Game updates** may introduce new barrier patterns. The installer and `Comprobar.cmd` warn when the game no longer matches the validated fingerprint.
 - **Smart App Control** blocks unsigned DLLs whose hash has no reputation. 7n loads with SAC on today; that may change, and the check script tests it on every run.
 - **Anti-cheat and online play:** the project never touches or bypasses the anti-cheat. Loading a proxy DLL into a game with online features is still at your own risk.
-- **Performance:** the GPU is the limit, and the translator adds no measurable load. FPS and frame times were not measured with a capture tool (see Results).
+- **Performance:** the GPU is the limit, and the translator adds no measurable load. About 20 FPS with the Low preset and about 28 FPS with the recommended settings in the built-in benchmark; results vary by about ±8 % between game sessions (see [Recommended graphics settings](#recommended-graphics-settings-and-frame-rate-measurements)).
 
 ## Repository layout
 
 ```
 vega/        translator, proxy, export table, forwarders, compile-time checks, recorded patterns, GPU bench (C#)
 scripts/     bench runners and the in-game attempt helper
-tools/       passive monitor, session summary and comparison, logging-cost micro-benchmark
+tools/       passive monitor, session summary and comparison, logging-cost micro-benchmark, ADL sensor and benchmark tools
 package/     ready-to-use installer package with the 7n and 7o DLLs (Spanish)
 docs/es/     technical reports and development log (Spanish)
 evidence/    anonymised proxy logs, attempt journals, monitoring data and analyses

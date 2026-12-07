@@ -36,10 +36,24 @@ without Enhanced Barriers, and the initial project structure. Thank you.
 At run time the DLL uses the Universal CRT, DXGI and the Windows or Agility SDK D3D12 runtime that are
 already on the system. None of them are redistributed.
 
+## Diagnostic tools: external software used but not redistributed
+
+- **PresentMon** ([GameTechDev/PresentMon](https://github.com/GameTechDev/PresentMon), MIT). It recorded the
+  frame times in `evidence/rendimiento-etapa2-20261206/`. `tools/sesion-medicion.ps1` launches it from a path
+  that the user supplies. It is not included in this repository.
+- **AMD Display Library (ADL).** `tools/AdlSensores.cs` is our own code. It calls the `atiadlxx.dll` that ships
+  with the AMD driver through P/Invoke, and only uses read functions (no `*_Set` calls). The function
+  signatures and sensor indices follow the public ADL SDK documentation. No ADL SDK files or driver files are
+  included.
+
 ## Not included
 
-- **Game files:** no Forza Horizon 6 executables, DLLs, Agility SDK binaries, assets or screenshots are
-  included. Logs contain only resource descriptions, barrier patterns and API results observed at run time.
+- **Game files:** no Forza Horizon 6 executables, DLLs, Agility SDK binaries, assets, screenshots or game
+  configuration files (`UserConfigSelections`) are included. The recommended settings are described as tables
+  in `docs/es/GUIA-CONFIGURACION-VEGA8.md`. Logs contain only resource descriptions, barrier patterns and API
+  results observed at run time.
+- **Per-process activity and raw PresentMon captures** from the performance sessions are not published,
+  because they list other applications on the test machine. Their summaries are published.
 - **Personal data:** user names, local paths, the host name and e-mail addresses were removed from the
   logs and documents. The published history starts from a clean commit.
 

@@ -56,3 +56,10 @@ carga con Smart App Control activo, rinde igual que la 7o en todo lo medible.
 - `evidence/sesion-juego-20261206/` (7n) y `evidence/sesion-juego-20261206-7o/` (7o): muestras, resúmenes, registros del traductor, eventos y `ANALISIS.md`.
 - `evidence/comparacion-7n-7o-20261206.txt`.
 - `docs/es/INVESTIGACION-SAC.md`.
+
+## Actualización: mediciones con el benchmark integrado y PresentMon
+
+Las limitaciones anteriores sobre FPS y tiempos por cuadro se cubrieron en una segunda etapa. Esa etapa usó el
+benchmark integrado del juego, sensores ADL a 250 ms y PresentMon 2.6.1.
+
+Resultados, configuración recomendada, método y limitaciones: [`GUIA-CONFIGURACION-VEGA8.md`](GUIA-CONFIGURACION-VEGA8.md).

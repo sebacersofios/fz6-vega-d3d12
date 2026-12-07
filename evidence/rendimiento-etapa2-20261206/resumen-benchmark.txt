@@ -1,0 +1,606 @@
+﻿Comparación por configuración (benchmark integrado de 60 s; FPS de GPU = costo de renderizado sin la espera de VSync).
+Valores: promedio de las corridas [mín–máx]. Sensores: mediana dentro de la ventana de cada corrida.
+
+
+
+Config         : A-C3base-W
+Corridas       : 1
+Render         : 1366x768
+FPS_GPU        : 20,2 [20,2–20,2]
+Low1           : 15,7 [15,7–15,7]
+Low01          : 14,3 [14,3–14,3]
+VsBase         : +0,0 %
+Frametime_ms   : 49,5
+Logrado        : 19,0 [19,0–19,0]
+SimCPU         : 56,6
+ProcCPU        : 35,4
+Intermitencias : 1
+Latencia_ms    : 154,7
+GPU_MHz        : 1.262 (mín 400)
+Actividad      : 97 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.500
+Mem_MHz        : 800
+TempGPU        : 58→59 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,44
+
+Config         : A-C3base
+Corridas       : 2
+Render         : 1366x768
+FPS_GPU        : 20,5 [20,5–20,5]
+Low1           : 16,6 [16,5–16,6]
+Low01          : 16,0 [15,8–16,1]
+VsBase         : +1,5 %
+Frametime_ms   : 48,8
+Logrado        : 20,0 [20,0–20,0]
+SimCPU         : 58,3
+ProcCPU        : 36,7
+Intermitencias : 0
+Latencia_ms    : 152,9
+GPU_MHz        : 1.281 (mín 400)
+Actividad      : 97 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.542
+Mem_MHz        : 800
+TempGPU        : 58→59 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,46
+
+Config         : B-C3sinBoost
+Corridas       : 1
+Render         : 1366x768
+FPS_GPU        : 20,5 [20,5–20,5]
+Low1           : 16,3 [16,3–16,3]
+Low01          : 14,3 [14,3–14,3]
+VsBase         : +1,5 %
+Frametime_ms   : 48,8
+Logrado        : 20,0 [20,0–20,0]
+SimCPU         : 58,0
+ProcCPU        : 36,4
+Intermitencias : 1
+Latencia_ms    : 152,8
+GPU_MHz        : 1.300 (mín 400)
+Actividad      : 97 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.550
+Mem_MHz        : 800
+TempGPU        : 58→60 °C
+TempCPUmax     : 61 °C
+FPSporW        : 1,46
+
+Config         : B2-C3cpu1200
+Corridas       : 1
+Render         : 1366x768
+FPS_GPU        : 19,7 [19,7–19,7]
+Low1           : 15,9 [15,9–15,9]
+Low01          : 13,8 [13,8–13,8]
+VsBase         : -2,5 %
+Frametime_ms   : 50,8
+Logrado        : 19,0 [19,0–19,0]
+SimCPU         : 55,8
+ProcCPU        : 35,1
+Intermitencias : 0
+Latencia_ms    : 158,4
+GPU_MHz        : 1.287 (mín 400)
+Actividad      : 97 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.500
+Mem_MHz        : 800
+TempGPU        : 59→59 °C
+TempCPUmax     : 59 °C
+FPSporW        : 1,41
+
+Config         : C1-CAS-UltraQ
+Corridas       : 1
+Render         : CAS Calidad Ultra (salida 1366x768; escala interna no informada)
+FPS_GPU        : 22,6 [22,6–22,6]
+Low1           : 18,3 [18,3–18,3]
+Low01          : 17,2 [17,2–17,2]
+VsBase         : +11,9 %
+Frametime_ms   : 44,2
+Logrado        : 22,0 [22,0–22,0]
+SimCPU         : 60,5
+ProcCPU        : 37,7
+Intermitencias : 0
+Latencia_ms    : 137,8
+GPU_MHz        : 1.262 (mín 400)
+Actividad      : 97 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.680
+Mem_MHz        : 800
+TempGPU        : 59→60 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,61
+
+Config         : C2-CAS-Calidad
+Corridas       : 1
+Render         : CAS Calidad (salida 1366x768; escala interna no informada)
+FPS_GPU        : 23,8 [23,8–23,8]
+Low1           : 19,0 [19,0–19,0]
+Low01          : 17,6 [17,6–17,6]
+VsBase         : +17,8 %
+Frametime_ms   : 42,0
+Logrado        : 23,0 [23,0–23,0]
+SimCPU         : 60,3
+ProcCPU        : 37,3
+Intermitencias : 0
+Latencia_ms    : 130,7
+GPU_MHz        : 1.425 (mín 400)
+Actividad      : 96 %
+APU_W          : 14,0
+GPU_W          : 11,0
+CPU_MHz        : 1.400
+Mem_MHz        : 800
+TempGPU        : 59→60 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,70
+
+Config         : C3-CAS-Balanceado
+Corridas       : 2
+Render         : CAS Balanceado (salida 1366x768; escala interna no informada)
+FPS_GPU        : 24,9 [24,9–24,9]
+Low1           : 19,4 [18,9–19,8]
+Low01          : 15,8 [15,3–16,2]
+VsBase         : +23,3 %
+Frametime_ms   : 40,2
+Logrado        : 24,0 [24,0–24,0]
+SimCPU         : 61,3
+ProcCPU        : 37,8
+Intermitencias : 5
+Latencia_ms    : 125,2
+GPU_MHz        : 1.244 (mín 400)
+Actividad      : 97 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.690
+Mem_MHz        : 800
+TempGPU        : 58→59 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,78
+
+Config         : C4-CAS-Rendimiento
+Corridas       : 1
+Render         : CAS Rendimiento (salida 1366x768; escala interna no informada)
+FPS_GPU        : 26,0 [26,0–26,0]
+Low1           : 19,9 [19,9–19,9]
+Low01          : 18,9 [18,9–18,9]
+VsBase         : +28,7 %
+Frametime_ms   : 38,5
+Logrado        : 25,0 [25,0–25,0]
+SimCPU         : 61,4
+ProcCPU        : 37,8
+Intermitencias : 0
+Latencia_ms    : 119,6
+GPU_MHz        : 1.212 (mín 400)
+Actividad      : 97 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.680
+Mem_MHz        : 800
+TempGPU        : 58→59 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,86
+
+Config         : D1-1280x720
+Corridas       : 2
+Render         : 1280x720
+FPS_GPU        : 17,9 [17,8–17,9]
+Low1           : 14,3 [14,1–14,5]
+Low01          : 12,8 [12,4–13,1]
+VsBase         : -11,6 %
+Frametime_ms   : 56,0
+Logrado        : 17,0 [17,0–17,0]
+SimCPU         : 55,3
+ProcCPU        : 35,9
+Intermitencias : 0
+Latencia_ms    : 175,5
+GPU_MHz        : 1.363 (mín 400)
+Actividad      : 97 %
+APU_W          : 14,0
+GPU_W          : 10,5
+CPU_MHz        : 1.467
+Mem_MHz        : 800
+TempGPU        : 58→60 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,28
+
+Config         : D2-1024x768
+Corridas       : 1
+Render         : 1024x768
+FPS_GPU        : 20,5 [20,5–20,5]
+Low1           : 16,2 [16,2–16,2]
+Low01          : 15,4 [15,4–15,4]
+VsBase         : +1,5 %
+Frametime_ms   : 48,8
+Logrado        : 20,0 [20,0–20,0]
+SimCPU         : 58,0
+ProcCPU        : 36,2
+Intermitencias : 0
+Latencia_ms    : 151,6
+GPU_MHz        : 1.287 (mín 400)
+Actividad      : 97 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.566
+Mem_MHz        : 800
+TempGPU        : 58→60 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,46
+
+Config         : E1-FSR-Calidad
+Corridas       : 1
+Render         : 912x512 (FSR 3.1.5 Calidad; salida 1366x768)
+FPS_GPU        : 18,3 [18,3–18,3]
+Low1           : 15,1 [15,1–15,1]
+Low01          : 13,3 [13,3–13,3]
+VsBase         : -9,4 %
+Frametime_ms   : 54,6
+Logrado        : 18,0 [18,0–18,0]
+SimCPU         : 56,0
+ProcCPU        : 35,5
+Intermitencias : 0
+Latencia_ms    : 173,6
+GPU_MHz        : 1.337 (mín 400)
+Actividad      : 96 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.550
+Mem_MHz        : 800
+TempGPU        : 59→60 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,31
+
+Config         : E2-FSR-AA-nativo
+Corridas       : 1
+Render         : 1366x768 (FSR 3.1.5 AA nativo)
+FPS_GPU        : 14,1 [14,1–14,1]
+Low1           : 12,0 [12,0–12,0]
+Low01          : 11,3 [11,3–11,3]
+VsBase         : -30,2 %
+Frametime_ms   : 70,9
+Logrado        : 14,0 [14,0–14,0]
+SimCPU         : 51,5
+ProcCPU        : 34,4
+Intermitencias : 0
+Latencia_ms    : 223,3
+GPU_MHz        : 1.387 (mín 400)
+Actividad      : 97 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.400
+Mem_MHz        : 800
+TempGPU        : 59→60 °C
+TempCPUmax     : 59 °C
+FPSporW        : 1,01
+
+Config         : E3-sinAA-nativo
+Corridas       : 1
+Render         : 1366x768
+FPS_GPU        : 18,0 [18,0–18,0]
+Low1           : 15,0 [15,0–15,0]
+Low01          : 13,0 [13,0–13,0]
+VsBase         : -10,9 %
+Frametime_ms   : 55,6
+Logrado        : 17,0 [17,0–17,0]
+SimCPU         : 54,6
+ProcCPU        : 35,4
+Intermitencias : 1
+Latencia_ms    : 173,1
+GPU_MHz        : 1.325 (mín 400)
+Actividad      : 97 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.450
+Mem_MHz        : 800
+TempGPU        : 58→60 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,29
+
+Config         : F1-C3base-control
+Corridas       : 1
+Render         : 1366x768
+FPS_GPU        : 17,6 [17,6–17,6]
+Low1           : 15,1 [15,1–15,1]
+Low01          : 13,6 [13,6–13,6]
+VsBase         : -12,9 %
+Frametime_ms   : 56,8
+Logrado        : 17,0 [17,0–17,0]
+SimCPU         : 56,2
+ProcCPU        : 36,2
+Intermitencias : 0
+Latencia_ms    : 177,5
+GPU_MHz        : 1.337 (mín 400)
+Actividad      : 97 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.566
+Mem_MHz        : 800
+TempGPU        : 58→59 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,26
+
+Config         : G0-C3base-reinicio-W
+Corridas       : 1
+Render         : 1366x768
+FPS_GPU        : 19,1 [19,1–19,1]
+Low1           : 12,0 [12,0–12,0]
+Low01          : 8,0 [8,0–8,0]
+VsBase         : -5,4 %
+Frametime_ms   : 52,4
+Logrado        : 19,0 [19,0–19,0]
+SimCPU         : 55,2
+ProcCPU        : 35,1
+Intermitencias : 5
+Latencia_ms    : 163,5
+GPU_MHz        : 1.250 (mín 200)
+Actividad      : 97 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.500
+Mem_MHz        : 800
+TempGPU        : 58→59 °C
+TempCPUmax     : 59 °C
+FPSporW        : 1,36
+
+Config         : G1-C3base-reinicio
+Corridas       : 1
+Render         : 1366x768
+FPS_GPU        : 18,9 [18,9–18,9]
+Low1           : 13,6 [13,6–13,6]
+Low01          : 12,4 [12,4–12,4]
+VsBase         : -6,4 %
+Frametime_ms   : 52,9
+Logrado        : 18,0 [18,0–18,0]
+SimCPU         : 54,4
+ProcCPU        : 34,8
+Intermitencias : 1
+Latencia_ms    : 165,6
+GPU_MHz        : 1.237 (mín 400)
+Actividad      : 97 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.533
+Mem_MHz        : 800
+TempGPU        : 58→59 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,35
+
+Config         : H1-MuyBajo
+Corridas       : 1
+Render         : 1366x768
+FPS_GPU        : 22,6 [22,6–22,6]
+Low1           : 17,4 [17,4–17,4]
+Low01          : 15,8 [15,8–15,8]
+VsBase         : +11,9 %
+Frametime_ms   : 44,2
+Logrado        : 22,0 [22,0–22,0]
+SimCPU         : 61,3
+ProcCPU        : 44,3
+Intermitencias : 1
+Latencia_ms    : 138,7
+GPU_MHz        : 1.337 (mín 400)
+Actividad      : 96 %
+APU_W          : 14,0
+GPU_W          : 11,0
+CPU_MHz        : 1.550
+Mem_MHz        : 800
+TempGPU        : 59→60 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,61
+
+Config         : H2-MuyBajo-trasCambioRes
+Corridas       : 2
+Render         : 1366x768
+FPS_GPU        : 25,2 [25,2–25,2]
+Low1           : 20,4 [20,2–20,5]
+Low01          : 18,0 [16,9–19,0]
+VsBase         : +24,8 %
+Frametime_ms   : 39,7
+Logrado        : 24,0 [24,0–24,0]
+SimCPU         : 62,7
+ProcCPU        : 44,9
+Intermitencias : 0
+Latencia_ms    : 124,4
+GPU_MHz        : 1.269 (mín 400)
+Actividad      : 96 %
+APU_W          : 14,0
+GPU_W          : 10,5
+CPU_MHz        : 1.593
+Mem_MHz        : 800
+TempGPU        : 59→60 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,80
+
+Config         : H3-MuyBajo-trasCambioRes2
+Corridas       : 1
+Render         : 1366x768
+FPS_GPU        : 24,7 [24,7–24,7]
+Low1           : 20,3 [20,3–20,3]
+Low01          : 17,3 [17,3–17,3]
+VsBase         : +22,3 %
+Frametime_ms   : 40,5
+Logrado        : 24,0 [24,0–24,0]
+SimCPU         : 61,3
+ProcCPU        : 43,9
+Intermitencias : 0
+Latencia_ms    : 126,6
+GPU_MHz        : 1.287 (mín 400)
+Actividad      : 96 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.600
+Mem_MHz        : 800
+TempGPU        : 58→59 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,76
+
+Config         : I0-C3-sesion3-W
+Corridas       : 1
+Render         : 1366x768
+FPS_GPU        : 17,8 [17,8–17,8]
+Low1           : 11,1 [11,1–11,1]
+Low01          : 6,3 [6,3–6,3]
+VsBase         : -11,9 %
+Frametime_ms   : 56,2
+Logrado        : 17,0 [17,0–17,0]
+SimCPU         : 50,7
+ProcCPU        : 32,8
+Intermitencias : 15
+Latencia_ms    : 176,3
+GPU_MHz        : NaN (mín NaN)
+Actividad      : NaN %
+APU_W          : NaN
+GPU_W          : NaN
+CPU_MHz        : NaN
+Mem_MHz        : NaN
+TempGPU        : NaN→NaN °C
+TempCPUmax     : NaN °C
+FPSporW        : NaN
+
+Config         : I1-C3-sesion3
+Corridas       : 1
+Render         : 1366x768
+FPS_GPU        : 19,2 [19,2–19,2]
+Low1           : 14,9 [14,9–14,9]
+Low01          : 13,1 [13,1–13,1]
+VsBase         : -5,0 %
+Frametime_ms   : 52,1
+Logrado        : 19,0 [19,0–19,0]
+SimCPU         : 55,7
+ProcCPU        : 35,6
+Intermitencias : 0
+Latencia_ms    : 162,7
+GPU_MHz        : 1.237 (mín 400)
+Actividad      : 97 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.566
+Mem_MHz        : 800
+TempGPU        : 58→59 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,37
+
+Config         : I2-C3-sesion3-trasCambioRes
+Corridas       : 1
+Render         : 1366x768
+FPS_GPU        : 19,0 [19,0–19,0]
+Low1           : 14,8 [14,8–14,8]
+Low01          : 13,8 [13,8–13,8]
+VsBase         : -5,9 %
+Frametime_ms   : 52,6
+Logrado        : 18,0 [18,0–18,0]
+SimCPU         : 54,8
+ProcCPU        : 34,9
+Intermitencias : 1
+Latencia_ms    : 164,8
+GPU_MHz        : 1.237 (mín 400)
+Actividad      : 96 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.500
+Mem_MHz        : 800
+TempGPU        : 59→60 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,36
+
+Config         : J1-P1
+Corridas       : 1
+Render         : 1366x768
+FPS_GPU        : 20,0 [20,0–20,0]
+Low1           : 15,4 [15,4–15,4]
+Low01          : 12,8 [12,8–12,8]
+VsBase         : -1,0 %
+Frametime_ms   : 50,0
+Logrado        : 19,0 [19,0–19,0]
+SimCPU         : 56,2
+ProcCPU        : 36,3
+Intermitencias : 3
+Latencia_ms    : 155,5
+GPU_MHz        : 1.237 (mín 400)
+Actividad      : 96 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.533
+Mem_MHz        : 800
+TempGPU        : 58→60 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,43
+
+Config         : J2-P2
+Corridas       : 1
+Render         : 1366x768
+FPS_GPU        : 22,1 [22,1–22,1]
+Low1           : 17,2 [17,2–17,2]
+Low01          : 15,5 [15,5–15,5]
+VsBase         : +9,4 %
+Frametime_ms   : 45,2
+Logrado        : 21,0 [21,0–21,0]
+SimCPU         : 57,7
+ProcCPU        : 41,2
+Intermitencias : 0
+Latencia_ms    : 141,2
+GPU_MHz        : 1.237 (mín 400)
+Actividad      : 96 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.640
+Mem_MHz        : 800
+TempGPU        : 58→60 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,58
+
+Config         : J3-P2-CASCalidad
+Corridas       : 1
+Render         : CAS Calidad (salida 1366x768)
+FPS_GPU        : 28,0 [28,0–28,0]
+Low1           : 20,5 [20,5–20,5]
+Low01          : 17,6 [17,6–17,6]
+VsBase         : +38,6 %
+Frametime_ms   : 35,7
+Logrado        : 27,0 [27,0–27,0]
+SimCPU         : 63,1
+ProcCPU        : 43,5
+Intermitencias : 3
+Latencia_ms    : 111,5
+GPU_MHz        : 1.212 (mín 400)
+Actividad      : 96 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.720
+Mem_MHz        : 800
+TempGPU        : 58→60 °C
+TempCPUmax     : 60 °C
+FPSporW        : 2,00
+
+Config         : J4-P2-CASUltraQ
+Corridas       : 1
+Render         : CAS Calidad Ultra (salida 1366x768)
+FPS_GPU        : 25,5 [25,5–25,5]
+Low1           : 16,4 [16,4–16,4]
+Low01          : 13,9 [13,9–13,9]
+VsBase         : +26,2 %
+Frametime_ms   : 39,2
+Logrado        : 25,0 [25,0–25,0]
+SimCPU         : 60,6
+ProcCPU        : 42,4
+Intermitencias : 3
+Latencia_ms    : 122,6
+GPU_MHz        : 1.200 (mín 400)
+Actividad      : 96 %
+APU_W          : 14,0
+GPU_W          : 10,0
+CPU_MHz        : 1.740
+Mem_MHz        : 800
+TempGPU        : 58→59 °C
+TempCPUmax     : 60 °C
+FPSporW        : 1,82
+
+
+
+
